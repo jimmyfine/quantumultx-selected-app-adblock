@@ -1,0 +1,8 @@
+{
+  "filter_remote": [
+    "https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/filter.snippet, tag=精选App去广告-过滤, enabled=true"
+  ],
+  "rewrite_remote": [
+    "https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/rewrite.snippet, tag=精选App去广告-重写, enabled=true"
+  ]
+}

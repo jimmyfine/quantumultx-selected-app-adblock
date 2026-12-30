@@ -1,0 +1,394 @@
+# --- 航旅纵横去广告 | 杏九 ---
+^https?:\/\/(discardrp|startup)\.umetrip\.com\/gateway\/api\/umetrip\/native url reject, tag=航旅纵横去广告-reject
+^https?:\/\/oss\.umetrip\.com\/fs\/advert\/polite url reject-dict, tag=航旅纵横去广告-reject-dict
+
+
+# --- 飞猪去广告 | 杏九 ---
+mtop\.fliggy\.crm\.pageresources url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.fliggy\.crm\.popresource url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.fliggy\.crm\.screen\.predict url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.my\.recommendcard url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.fliggy\.tripzoo\.newcrowd\.couponlist url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.marketing\.section url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.hotel\.bnbguessyoulikev2 url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.hotel\.guess\.recommend url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.hotel\.homerecommend url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.hotel\.hotelhome url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.train\.coupon url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.train\.queryrecommendroute url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.fliggy\.recommend\.common\.guess\.tab\.feeds url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.tfsug\.home\.topbanner url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.traffic\.prefetchresource url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.train\.homepage url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.tfsug\.sug\.list url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.cheap\.flight\.suggest url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.train\.searchranklist url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.bus\.bushomepage url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.tfsug\.home url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.traffic\.homepage\.gateway url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.ftaxi\.promotion\.cards\.suggest url reject-dict, tag=飞猪去广告-请求拦截
+mtop\.trip\.hotel\.recommend url reject-dict, tag=飞猪去广告-请求拦截
+
+
+# --- 淘宝去广告 | 杏九 ---
+^https?:\/\/(?:amdc\.(?:m|wapa)\.taobao\.com|\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?)\/amdc\/mobileDispatch\?.*appkey=21380790 url reject, tag=淘宝去广告-reject
+^https?:\/\/(?:(?:guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?|waimai-guide\.ele\.me)\/gw\/ url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=淘宝去广告-请求头替换
+^https?:\/\/(?:(?:guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?|waimai-guide\.ele\.me)\/gw\/ url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=淘宝去广告-请求头删除
+^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.(?:taobao\.(?!idle)|(?:tmall|alibaba|relationrecommend|trade|cainiao|cnmd|cnt|com\.cainiao|alsc|guge)\.) url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=淘宝去广告-请求头替换
+^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.(?:taobao\.(?!idle)|(?:tmall|alibaba|relationrecommend|trade|cainiao|cnmd|cnt|com\.cainiao|alsc|guge)\.) url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=淘宝去广告-请求头删除
+^https?:\/\/poplayer\.template\.alibaba\.com\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.wireless\.home\.splash\.awesome\.get\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.homepage\.miniapp\.secondfloor\.getconfig\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.auge\.delivery\.private\.popup\.control\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.social\.pop\.get\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.detail\.assistant\.float\.get\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.wireless\.home\.pop\.fatigue\.record\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/waimai-guide\.ele\.me\/gw\/mtop\.alsc\.upp\.tbet\.(?:send|floatrodassetquery)\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.cainiao\.pickup\.xy\.query\.user\.growth\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.cnmd\.pickup\.ads\.show\.queryadvertisement\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.cnmd\.cnt\.netflow\.ads\.show\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.cnmd\.pickup\.ads\.reply\.replyexpose\.batch\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.(?:cnt|cainiao\.nbnetflow)\.reply\.taouser\.expose\.mreply\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.cainiao\.pickup\.(?:identity\.popup\.getnextpopupforidentitycode|popup\.getnextpickuppopup|xiaoyuan\.queryorderawardpopup|xy\.resource\.home\.footer)\/ url reject-dict, tag=淘宝去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.com\.cainiao\.pickup\.user\.queryusergrowthadvertise\/ url reject-dict, tag=淘宝去广告-reject-dict
+
+
+# --- 盒马去广告 | 杏九 ---
+^https?:\/\/acs-m\.freshippo\.com\/ url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=盒马去广告-请求头替换
+^https?:\/\/acs-m\.freshippo\.com\/ url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=盒马去广告-请求头删除
+
+
+# --- 大麦去广告 | 杏九 ---
+^https?:\/\/(?:acs|guide-acs)\.m\.taobao\.com\/gw\/ url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=大麦去广告-请求头替换
+^https?:\/\/(?:acs|guide-acs)\.m\.taobao\.com\/gw\/ url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=大麦去广告-请求头删除
+
+
+# --- 山姆去广告 | 杏九 ---
+^https?:\/\/api-sams\.walmartmobile\.cn\/ url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=山姆去广告-请求头替换
+^https?:\/\/api-sams\.walmartmobile\.cn\/ url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=山姆去广告-请求头删除
+^https?:\/\/api-sams\.walmartmobile\.cn\/api\/v\d+\/sams\/goods-sr-portal\/cartRecommend url reject-dict, tag=山姆去广告-reject-dict
+
+
+# --- 大众点评去广告 | SummerSun ---
+^https?:\/\/(?:httpdns|httpdnsvip|httpdnsmultiapi|httpdnsmultiapivip)\.meituan\.com\/ url reject, tag=大众点评去广告-reject
+^http:\/\/103\.37\.155\.60\/fetch url reject, tag=大众点评去广告-reject
+^https?:\/\/mapi\.dianping\.com\/mapi\/operating\/loadsplashconfig\.bin url reject, tag=大众点评去广告-reject
+^https?:\/\/mapi\.dianping\.com\/mapi\/useroperation\/activity\/visualpage\/ url reject, tag=大众点评去广告-reject
+^https?:\/\/mapi\.dianping\.com\/mapi\/guesslike\/(?:index|oversea)feeds\.bin url request-header (?i)(\r\n)pragma\-compress:[ \t]*[^\r\n]*(\r\n) request-header $1pragma-compress: gzip$2, tag=大众点评去广告-请求头替换
+^https?:\/\/mapi\.dianping\.com\/mapi\/guesslike\/(?:index|oversea)feeds\.bin url request-header (?i)(\r\n)(?:zstd\-v):[^\r\n]*(?=\r\n) request-header $1, tag=大众点评去广告-请求头删除
+
+
+# --- 天猫去广告 | 杏九 ---
+^http:\/\/(?:amdc\.(?:m|wapa)\.taobao\.com|\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?)\/amdc\/mobileDispatch\?.*appkey=12615387 url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=天猫去广告-请求头替换
+^http:\/\/(?:amdc\.(?:m|wapa)\.taobao\.com|\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?)\/amdc\/mobileDispatch\?.*appkey=12615387 url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=天猫去广告-请求头删除
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com\/gw\/mtop\.(?:tmall\.(?:infinity\.gateway\.execute|recommend\.trade\.rec\.feeds)|tmallx\.search\.(?:placeholder|searchsign|hq|hotsalelist4xservice)|fc\.(?:resource\.(?:tacdata|data|float\.protocol)\.get|touch\.msgbox(?:frontfacade\.querymodulesconfig|\.topcard\.get)))\/ url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=天猫去广告-请求头替换
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com\/gw\/mtop\.(?:tmall\.(?:infinity\.gateway\.execute|recommend\.trade\.rec\.feeds)|tmallx\.search\.(?:placeholder|searchsign|hq|hotsalelist4xservice)|fc\.(?:resource\.(?:tacdata|data|float\.protocol)\.get|touch\.msgbox(?:frontfacade\.querymodulesconfig|\.topcard\.get)))\/ url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=天猫去广告-请求头删除
+^https?:\/\/poplayer\.template\.alibaba\.com\/ url reject-dict, tag=天猫去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com\/gw\/mtop\.tmall\.rpm\.splash\.query\/ url reject-dict, tag=天猫去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com\/gw\/mtop\.tmall\.fc\.resource\.fatigue\.expose\/ url reject-dict, tag=天猫去广告-reject-dict
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com\/gw\/mtop\.alibaba\.tmall\.app\.ad\.event\.report\/ url reject-dict, tag=天猫去广告-reject-dict
+
+
+# --- 沃尔玛去广告 | 杏九 ---
+^https?:\/\/api-hyper\.walmartmobile\.cn\/ url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=沃尔玛去广告-请求头替换
+^https?:\/\/api-hyper\.walmartmobile\.cn\/ url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=沃尔玛去广告-请求头删除
+
+
+# --- 猫眼去广告 | 杏九 ---
+^https?:\/\/[^/]+\/api\/multi\/loadbalance url reject, tag=猫眼去广告-reject
+
+
+# --- Pixiv去广告 | chaoscard[https://github.com/chaoscard] ---
+^https:\/\/oauth\.secure\.pixiv\.net\/auth\/token url jsonjq-response-body '(.response.user.is_premium = true) | (.user.is_premium = true)', tag=Pixiv去广告-JSON净化
+
+
+# --- 翼支付去广告 | chaoscard[https://github.com/chaoscard] ---
+# 拦截开屏广告接口
+^https?:\/\/mapi-app\.bestpay\.com\.cn\/gapi\/appClient\/noEnc\/unionOpenAds url reject-200, tag=翼支付去广告-reject-200
+
+
+# --- 瑞幸咖啡去广告 | 杏九 ---
+^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/ad\/deviceReport url reject, tag=瑞幸咖啡去广告-reject
+
+
+# --- 阿里巴巴去广告 | 杏九 ---
+^https?:\/\/(?:amdc\.(?:m|wapa)\.taobao\.com|\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?)\/amdc\/mobileDispatch\?.*appkey=21622010 url reject, tag=阿里巴巴去广告-reject
+^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/(?:mtop\.(?:1688|alibaba\.(?:cbu|wcs|cybert)|cbu|relationrecommend\.wirelessrecommend|taobao\.upp\.service\.gateway)\.|com\.alibaba\.china\.zgc\.) url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=阿里巴巴去广告-请求头替换
+^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/(?:mtop\.(?:1688|alibaba\.(?:cbu|wcs|cybert)|cbu|relationrecommend\.wirelessrecommend|taobao\.upp\.service\.gateway)\.|com\.alibaba\.china\.zgc\.) url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=阿里巴巴去广告-请求头删除
+^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.cbu\.(?:global\.ads\.skan\.query|user\.movingline\.gateway)\/ url reject-dict, tag=阿里巴巴去广告-reject-dict
+
+
+# --- 菜鸟去广告 | 杏九 ---
+^https?:\/\/(?:(?:cn-acs\.m|e2e-mtop|netflow-mtop|netflow-reply-mtop|home-bff-mtop|nbpushcenter-mtop|cnactivitycenter-mtop|cn-lde-mtop|acs-m\.conso)\.cainiao\.com\/(?:gw|h5)\/|guide-acs\.m\.taobao\.com\/(?:gw|h5)\/mtop\.(?:cainiao|cnmd|com\.cainiao)\.) url request-header (?i)(\r\n)Accept\-Encoding:[ \t]*[^\r\n]*(\r\n) request-header $1Accept-Encoding: gzip$2, tag=菜鸟去广告-请求头替换
+^https?:\/\/(?:(?:cn-acs\.m|e2e-mtop|netflow-mtop|netflow-reply-mtop|home-bff-mtop|nbpushcenter-mtop|cnactivitycenter-mtop|cn-lde-mtop|acs-m\.conso)\.cainiao\.com\/(?:gw|h5)\/|guide-acs\.m\.taobao\.com\/(?:gw|h5)\/mtop\.(?:cainiao|cnmd|com\.cainiao)\.) url request-header (?i)(\r\n)(?:available\-dictionary|Available\-Dictionary|x\-zstd|X\-Zstd):[^\r\n]*(?=\r\n) request-header $1, tag=菜鸟去广告-请求头删除
+^https?:\/\/(?:(?:cn-acs\.m|e2e-mtop|netflow-mtop|netflow-reply-mtop|home-bff-mtop|nbpushcenter-mtop|cnactivitycenter-mtop|cn-lde-mtop|acs-m\.conso|page)\.cainiao\.com\/|guide-acs\.m\.taobao\.com\/(?:gw|h5)\/mtop\.(?:cainiao|cnmd|com\.cainiao)\.|mobilegw(?:-sibling)?\.alipay\.com\/mgw\.htm) url response-header (?i)(\r\n)Alt\-Svc:[ \t]*[^\r\n]*(\r\n) response-header $1Alt-Svc: clear$2, tag=菜鸟去广告-响应头替换
+^https?:\/\/(?:netflow-mtop\.cainiao\.com|guide-acs\.m\.taobao\.com)\/(?:gw|h5)\/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.index(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_01.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/(?:guide-acs\.m\.taobao\.com|cn-acs\.m\.cainiao\.com|netflow-mtop\.cainiao\.com)\/(?:gw|h5)\/mtop\.cainiao\.adx\.flyad\.getad(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_02.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/(?:guide-acs\.m\.taobao\.com|cn-acs\.m\.cainiao\.com)\/(?:gw|h5)\/mtop\.cainiao\.pubaccount\.daily\.task\.activity\.task\.query(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_03.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/cn-acs\.m\.cainiao\.com\/(?:gw|h5)\/mtop\.cainiao\.tdwxgateway\.common\.official\.follow\.guide(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_04.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/cn-acs\.m\.cainiao\.com\/(?:gw|h5)\/mtop\.cainiao\.tdwxgateway\.feedback\.batch\.query\.info\.v2(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_05.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/cn-acs\.m\.cainiao\.com\/(?:gw|h5)\/mtop\.cainiao\.tdwxgateway\.notify\.recommend(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_06.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/cn-acs\.m\.cainiao\.com\/(?:gw|h5)\/mtop\.cainiao\.tdwxgateway\.longquan\.getresourcecontent(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_07.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/guide-acs\.m\.taobao\.com\/(?:gw|h5)\/mtop\.com\.cainiao\.longquan\.place\.getpageresourcecontent(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_08.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/guide-acs\.m\.taobao\.com\/(?:gw|h5)\/mtop\.cainiao\.tdbuyer\.query\.alipay\.notify\.msg\.template\.subscribe(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_09.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/(?:cn-acs\.m\.cainiao\.com|guide-acs\.m\.taobao\.com)\/(?:gw|h5)\/mtop\.cainiao\.adkeyword\.get(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_10.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/(?:cn-acs\.m\.cainiao\.com|guide-acs\.m\.taobao\.com)\/(?:gw|h5)\/mtop\.cainiao\.tdbuyer\.agent\.activity\.title\.config(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_11.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/home-bff-mtop\.cainiao\.com\/(?:gw|h5)\/mtop\.cainiao\.app\.home\.v90\.bottom\.area(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_12.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/(?:cn-acs\.m\.cainiao\.com|guide-acs\.m\.taobao\.com)\/(?:gw|h5)\/mtop\.cainiao\.school\.homedelivery\.app\.home\.entry\.bubble(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_13.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/guide-acs\.m\.taobao\.com\/(?:gw|h5)\/mtop\.cainiao\.pickup\.business\.alipay\.user\.growth\.feeds\.query(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_14.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/guide-acs\.m\.taobao\.com\/(?:gw|h5)\/mtop\.cainiao\.pickup\.popup\.getnextpopupforalipay(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_15.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/guide-acs\.m\.taobao\.com\/(?:gw|h5)\/mtop\.cnmd\.pickup\.ads\.(?:show\.queryadvertisement|reply\.replyexpose\.batch)\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_16.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/(?:(?:home-bff-mtop|nbpushcenter-mtop|cnactivitycenter-mtop|cn-acs\.m)\.cainiao\.com|guide-acs\.m\.taobao\.com)\/(?:gw|h5)\/(?:mtop\.cainiao\.app\.home\.tabbar\.marketing\.get(?:\.cn)?|mtop\.cainiao\.nbpushcenter\.package\.homepage\.pop(?:\.cn)?|mtop\.cnactivitycenter\.feedsactivity\.queryexpandprogress(?:\.cn)?|mtop\.cainiao\.tdbuyer\.user\.vip88\.guide\.material\.get(?:\.cn)?)\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_17.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/(?:(?:netflow-reply-mtop|cn-acs\.m|acs-m\.conso)\.cainiao\.com|guide-acs\.m\.taobao\.com)\/(?:gw|h5)\/mtop\.cainiao\.(?:guoguo\.(?:tdwxgateway\.)?ads\.(?:expose\.mreply|expose\.reply|click\.reply|close\.reply)|global\.cngcf\.ads\.expose\.mreply)(?:\.cn)?\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_18.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/cn-acs\.m\.cainiao\.com\/(?:gw|h5)\/mtop\.cainiao\.guoguo\.tdwxgateway\.ads\.show(?:\.cn)?\/.*(?:%22|")pit(?:%22|")(?:%3A|:)(?:%22|")(?:629|690|1140|1235|1471|1852|1856|1933|1938|2008|2069|2241|2288|2364|2461|2656|2660|2740|2741|2748|2787|2788|2794|2823|2832|2833)(?:%22|") url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_19.js, tag=菜鸟去广告-静态JSON响应
+^https?:\/\/(?:netflow-mtop\.cainiao\.com|guide-acs\.m\.taobao\.com)\/(?:gw|h5)\/mtop\.cainiao\.guoguo\.nbnetflow\.ads\.show(?:\.login)?(?:\.cn)?\/.*(?:%22|")pit(?:%22|")(?:%3A|:)(?:%22|")(?:10|52|177|205|328|366|469|481|498|615|618|629|690|894|899|958|1018|1028|1137|1140|1162|1235|1273|1275|1308|1332|1354|1371|1372|1391|1431|1471|1498|1555|1562|1788|1827|1852|1856|1893|1933|1938|2008|2069|2090|2114|2115|2117|2121|2125|2163|2166|2189|2190|2241|2253|2260|2288|2351|2364|2373|2415|2461|2466|2467|2468|2485|2491|2506|2575|2621|2656|2660|2714|2719|2721|2740|2741|2748|2756|2787|2788|2794|2823|2832|2833)(?:%22|") url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_20.js, tag=菜鸟去广告-静态JSON响应
+
+
+# --- 大润发优鲜去广告 | 杏九 ---
+^https?:\/\/www-yxapp\.feiniu\.com\/home\/popupWindow\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_21.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/www-yxapp\.feiniu\.com\/home\/floatAdvert\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_22.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/www-yxapp\.feiniu\.com\/home\/shopCartNewPopu\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_23.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/www-yxapp\.feiniu\.com\/home\/sendGiftOnLoad\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_24.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/capital-yxapp\.feiniu\.com\/voucher\/douyin\/popup\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_25.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/capital-yxapp\.feiniu\.com\/voucher\/searchVoucherPop\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_26.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/search-yxapp\.feiniu\.com\/keySearch\/popVoucherByKeyword\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_27.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/membase-yxapp\.feiniu\.com\/misc\/(?:queryAppComment|smallSurveyQuestion)\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_28.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/aiguide-yxapp\.feiniu\.com\/aiGuide\/showAiGuide\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_29.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/www-yxapp\.feiniu\.com\/home\/keywords\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_30.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/search-yxapp\.feiniu\.com\/rankList\/listAll\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_31.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/search-yxapp\.feiniu\.com\/hotSelling\/secondLeveList\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_32.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/search-yxapp\.feiniu\.com\/recommend\/memberIndexGoodsList\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_33.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/search-yxapp\.feiniu\.com\/recommend\/cartPageRecommend\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_34.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/www-yxapp\.feiniu\.com\/goods\/freshMoneyVoucher\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_35.js, tag=大润发优鲜去广告-静态JSON响应
+^https?:\/\/(?:search|member)-yxapp\.feiniu\.com\/(?:onoff\/tencentRecommend\/trackingReport|report\/ad\/activation)\/ url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_36.js, tag=大润发优鲜去广告-静态JSON响应
+
+
+# --- 首旅如家去广告 | 杏九 ---
+^https?:\/\/app\.homeinns\.com\/api\/landing(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_37.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/app\.homeinns\.com\/api\/v7\/index_popups(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_38.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/app\.homeinns\.com\/api\/v7\/index_popups\/display_callback(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_39.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/app\.homeinns\.com\/api\/v5\/splashes\/top_brand(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_40.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/app\.homeinns\.com\/api\/v6\/index_service_badges(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_41.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/shop\.bthhotels\.com\/apiapplets\/marketing\/getPopUpSettingH5(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_42.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/shop\.bthhotels\.com\/apiapplets\/customer\/coupon\/queryFreshCustomerCouponInfo(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_43.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/shop\.bthhotels\.com\/apiapplets\/customer\/coupon\/remindCouponMessage(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_44.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/shop\.bthhotels\.com\/apiapplets\/marketing\/couponActivity\/skuPage\/available(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_45.js, tag=首旅如家去广告-静态JSON响应
+^https?:\/\/shop\.bthhotels\.com\/apiapplets\/customer\/customer\/behavior\/addCustomerBehaviorByType(?:\?|$) url script-echo-response https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_mock_46.js, tag=首旅如家去广告-静态JSON响应
+
+
+# --- 百度地图去广告 | 杏九 ---
+^https?:\/\/newclient\.map\.baidu\.com\/grow-engine\/api\/common\/userHome url reject-dict, tag=百度地图去广告-reject-dict
+^https?:\/\/newclient\.map\.baidu\.com\/virtualassets\/skin\/ucenterrecommend url reject-dict, tag=百度地图去广告-reject-dict
+^https?:\/\/map-push\.cdn\.bcebos\.com\/0a90a35786360906817193cf161afd00\.png url reject-img, tag=百度地图去广告-reject-img
+^https?:\/\/lbsugc\.cdn\.bcebos\.com\/ad_ops\/ url reject-img, tag=百度地图去广告-reject-img
+
+
+# --- 汉堡王中国去广告 | 杏九 ---
+^https?:\/\/k8s-log-ca01611ad81414ceeb6e7da0916de6f6b\.cn-shanghai\.log\.aliyuncs\.com\/logstores\/prod_mini_tracking\/track url reject-200, tag=汉堡王中国去广告-reject-200
+
+
+# --- 霸王茶姬去广告 | 杏九 ---
+^https?:\/\/(?:miniapp|webapiga)\.qmai\.cn\/web\/catering(?:2-apiserver)?\/advertising\/ad\/advertiseExpose(\?|$) url reject-200, tag=霸王茶姬去广告-reject-200
+
+
+# --- 美团外卖去广告 | 杏九 ---
+^https?:\/\/(?:httpdns|httpdnsvip|httpdnsmultiapi|httpdnsmultiapivip)\.meituan\.com\/ url reject, tag=美团外卖去广告-reject
+^http:\/\/103\.37\.155\.60\/fetch url reject, tag=美团外卖去广告-reject
+^http:\/\/httpdns\.baidubce\.com\/v4\/resolve\?.*account_id=123697 url reject, tag=美团外卖去广告-reject
+^http:\/\/resolvers-cn\.httpdns\.aliyuncs\.com\/185740\/ url reject, tag=美团外卖去广告-reject
+^https?:\/\/mads\.meituan\.com\/mtwmadlog url reject-200, tag=美团外卖去广告-reject-200
+
+
+# --- 航旅纵横去广告 | 杏九 ---
+(?i)^https?:\/\/(bkclient|umerp|home|umehome|sns|appmsg)\.umetrip\.com(\.cn)?\/gateway\/api\/umetrip\/native(?:\?.*)?$ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_01_01.js, tag=航旅纵横去广告-script-response-body
+
+
+# --- 挖煤姬去广告 | 杏九 ---
+^https:\/\/app\.meruki\.cn\/\?.*n=Sig\.Front\. url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_02_02.js, tag=挖煤姬去广告
+
+
+# --- 飞猪去广告 | 杏九 ---
+^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.(?:fliggy\.crm\.screen\.availablesplashstrategies|trip\.badge\.query|trip\.search\.hotword\.rax|fliggy\.traveldetail\.ultron\.detail\.thirdscreen\.get|fliggy\.ssif\.pattern\.home|fliggy\.guide\.pattern\.route)/[0-9.]+ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_03_03.js, tag=飞猪去广告
+
+
+# --- 淘宝去广告 | 杏九 ---
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.relationrecommend\.newfacerecommend\.recommend\/ url script-request-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_04_04.js, tag=淘宝去广告-淘宝非首页推荐流0ms拦截
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.(?:taobao\.wireless\.home\.(?:newface\.(?:awesome|stream)\.(?:get|newget)|awesome\.(?:get|recommend|homepage\.recommend|update)|refresh)|relationrecommend\.newfacerecommend\.recommend)\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_04_04.js, tag=淘宝去广告-淘宝首页精简
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.taobao\.(?:reborn\.mclaren(?:\.(?:async|stream|pageback\.stream))?|mclaren\.menue\.(?:get|general\.view)|volvo\.mytaobao)\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_04_04.js, tag=淘宝去广告-我的淘宝精简
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.(?:trade\.(?:(?:query|update)\.bag|receipt\.rendersimplepaysuccess)|relationrecommend\.wirelessrecommend\.recommend\/(?:1|2)\.0|taobao\.(?:detail\.data\.get|newbuy\.data\.(?:adjust|build)|bentley\.plugin\.account\.batch|wireless\.amp\.imba\.sync\.rebase|alimp\.bentley\.msg\.deliver|shot\.resources\.load|upp\.service\.gateway|mp\.ucp\.forward\.gateway|regera\.searchbar\.get)|trade\.order\.build|guge\.guangguang\.redpoint)\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_04_04.js, tag=淘宝去广告-淘宝全站去广告与净化
+^https?:\/\/waimai-guide\.ele\.me\/gw\/mtop\.alsc\.(?:eleme\.miniapp\.(?:collection\.)?homepagev1(?:\.meishi)?|channel\.eat\.homepagev1|card\.carddatarecallfacade|newretail\.drug\.channelv1(?:\.collection)?)\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_04_04.js, tag=淘宝去广告-淘宝闪购精简
+
+
+# --- 3HK去广告 | 杏九 ---
+^https:\/\/capps\.three\.com\.hk\/My3App\/banner url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_05_05.js, tag=3HK去广告-3HK弹窗
+^https:\/\/capps\.three\.com\.hk\/My3App\/appConfig url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_05_05.js, tag=3HK去广告-Travel-AI
+
+
+# --- 盒马去广告 | 杏九 ---
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.render\.querysinglepage\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马开屏
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.render\.queryindexpage\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马首页
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.render\.querysearchpage\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马搜索页
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.sg\.querysinglescene\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马搜索底纹词
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.render\.querymypage\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马我的页
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.render\.querytabfeedstream\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马底部瀑布流
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.render\.queryChannelPage\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马新版首页
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.render\.querychannelfeedstream\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马新版瀑布流
+^https:\/\/acs-m\.freshippo\.com\/gw\/mtop\.wdk\.render\.querynoshopbanner\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_06_06.js, tag=盒马去广告-盒马无店banner
+
+
+# --- 大麦去广告 | 杏九 ---
+^https?:\/\/(?:acs|guide-acs)\.m\.taobao\.com\/gw\/mtop\.damai\. url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_07_07.js, tag=大麦去广告
+^https?:\/\/(?:acs|guide-acs)\.m\.taobao\.com\/gw\/mtop\.alibaba\.emas\.publish\.update\.get\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_07_07.js, tag=大麦去广告-大麦更新提示
+^https?:\/\/(?:acs|guide-acs)\.m\.taobao\.com\/gw\/mtop\.film\. url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_07_07.js, tag=大麦去广告-大麦电影广告
+
+
+# --- 山姆去广告 | 杏九 ---
+^https?:\/\/api-sams\.walmartmobile\.cn\/api\/v\d+\/sams\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_08_08.js, tag=山姆去广告
+
+
+# --- 大众点评去广告 | SummerSun ---
+^https?:\/\/mapi\.dianping\.com\/mapi\/(?:dphomepage\/(?:homeframe|operationcomponents)|mytabfeedpromote(?:v2)?|getmytabelements(?:v2|v3)?|noble\/mytablifeartistcard|friendship\/mynobleuser|user|searchindexprompt|hotsuggest|searchdirectsuggest|guesslike\/(?:index|oversea)feeds)\.bin url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_09_09.js, tag=大众点评去广告-点评-去广告与界面净化
+^https?:\/\/mapi\.dianping\.com\/mapi\/dphomepage\/indexmodules\.bin url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_09_09.js, tag=大众点评去广告-点评-首页金刚区与运营位净化
+^https?:\/\/mapi\.dianping\.com\/mapi\/halo\/halo\.newparam url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_09_09.js, tag=大众点评去广告-点评-去收藏浏览区
+
+
+# --- 天猫去广告 | 杏九 ---
+^http:\/\/(?:amdc\.(?:m|wapa)\.taobao\.com|\d{1,3}(?:\.\d{1,3}){3}(?::\d+)?)\/amdc\/mobileDispatch\?.*appkey=12615387 url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_10_10.js, tag=天猫去广告-天猫AMDC清洗
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com\/gw\/mtop\.(?:tmall\.(?:fc\.resource\.popplayer\.precheck|recommend\.trade\.rec\.feeds)|fc\.(?:resource\.(?:float\.protocol|data)\.get|touch\.msgbox\.topcard\.get)|tmallx\.search\.(?:searchsign|hq|hotsalelist4xservice))\/ url script-request-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_10_10.js, tag=天猫去广告-天猫0ms直截弹窗热搜资源与推荐流
+^https?:\/\/(?:acs|guide-acs|trade-acs)\.m\.taobao\.com\/gw\/mtop\.(?:tmall\.(?:infinity\.gateway\.execute|recommend\.trade\.rec\.feeds)|tmallx\.search\.(?:placeholder|searchsign|hq|hotsalelist4xservice)|fc\.(?:resource\.(?:tacdata|data|float\.protocol)\.get|touch\.msgbox(?:frontfacade\.querymodulesconfig|\.topcard\.get)))\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_10_10.js, tag=天猫去广告-天猫精简
+
+
+# --- 沃尔玛去广告 | 杏九 ---
+^https?:\/\/api-hyper\.walmartmobile\.cn\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_11_11.js, tag=沃尔玛去广告
+
+
+# --- 麦当劳去广告 | 杏九 ---
+^https?:\/\/api\d*\.mcd\.cn\/bff\/portal\/home\/splash url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_12_12.js, tag=麦当劳去广告-麦当劳开屏
+
+
+# --- 星巴克中国去广告 | 杏九 ---
+^https:\/\/bff\.starbucks\.com\.cn\/app-bff-api\/(auth|default)\/app-config\/full(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_13_13.js, tag=星巴克中国去广告-星巴克-去除开屏广告
+^https:\/\/bff\.starbucks\.com\.cn\/app-bff-api\/(auth|default)\/event\/promotion\/distribution(\/refresh)?(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_13_13.js, tag=星巴克中国去广告-星巴克-去除弹窗与推广
+^https:\/\/bff\.starbucks\.com\.cn\/(bff2\/(api\/)?home\/v2|app-bff-api\/(auth|default)\/getRecommendStarNews|bff2\/marketing\/banners)(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_13_13.js, tag=星巴克中国去广告-星巴克-首页净化
+^https:\/\/bff\.starbucks\.com\.cn\/(bff2\/user\/account\/profile|app-bff-api\/(auth|default)\/mine\/info)(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_13_13.js, tag=星巴克中国去广告-星巴克-我的页面净化
+^https:\/\/bff\.starbucks\.com\.cn\/bff2\/merge\/(mop|mod)\/store-menu(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_13_13.js, tag=星巴克中国去广告-星巴克-点单页横幅净化
+
+
+# --- 华住会去广告 | 杏九 ---
+^https:\/\/hweb-manager\.huazhu\.com\/config\/getStaticConfig(\?|$) url script-request-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_14_14.js, tag=华住会去广告-华住会-静态配置急速同步
+^https:\/\/res-pub\.huazhu\.com\/frontconf\/(tabbarconfig_45|homeconfig_45|personalconfig|membercentermarketingconfig)\/ url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_14_14.js, tag=华住会去广告-华住会-静态配置急速下发
+^https:\/\/(hweb-manager\.huazhu\.com\/(start\/getAppStartPage|notice\/getAppPopupNotifyAlert|hotels\/ad\/getHotelListNotice(Merge)?)|hweb-personalcenter\.huazhu\.com\/(notice\/getMemberCenterAlert|v2\/personalCenter\/rightAndInterest\/(getTabbarPop|getLoinBanner)|login\/secNumVerify\/guidePopup)|hweb-hotel\.huazhu\.com\/home\/getHomeLoinBanner|callback\.huazhu\.com\/api\/ma\/v1\/callback\/client\/popUp\/list|res-pub\.huazhu\.com\/frontconf\/membercentermarketingconfig\/) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_14_14.js, tag=华住会去广告-华住会-去除开屏弹窗与广告横幅
+^https:\/\/res-pub\.huazhu\.com\/frontconf\/tabbarconfig_45\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_14_14.js, tag=华住会去广告-华住会-底栏净化
+^https:\/\/(res-pub\.huazhu\.com\/frontconf\/homeconfig_45\/|hweb-hotel\.huazhu\.com\/+(hotels\/hotel\/search\/defaultword|home\/(queryNewNotice|v2\/queryMemberRight|querySelectHotel|queryHotelBrand))) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_14_14.js, tag=华住会去广告-华住会-首页净化
+^https:\/\/res-pub\.huazhu\.com\/frontconf\/personalconfig\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_14_14.js, tag=华住会去广告-华住会-我的页面净化
+^https:\/\/hweb-hotel\.huazhu\.com\/v2\/hotels\/hotelDetail\/getMergeDetail(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_14_14.js, tag=华住会去广告-华住会-酒店详情页净化
+
+
+# --- 亚朵去广告 | 杏九 ---
+^https:\/\/api2\.yaduo\.com\/atourlife\/(activity\/appLaunch|material\/listMaterials|home\/homeUserDataV2|member\/queryMarketingDataV2)(\?.*)?$ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_15_15.js, tag=亚朵去广告-亚朵净化-主接口
+^https:\/\/user-gateway\.yaduo\.com\/api\/hotel\/(home\/resource|home\/recommend|search\/searchPageContent)(\?.*)?$ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_15_15.js, tag=亚朵去广告-亚朵净化-酒店接口
+
+
+# --- 锦江荟去广告 | 杏九 ---
+^https:\/\/hwy-gapi\.bestwehotel\.com\/(message\/adLabel\/v2\/getAdList|message\/alert|cli\/app\/frame\/v1\/(flist|fdetail))(\?.*)?$ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_16_16.js, tag=锦江荟去广告-锦江荟净化-主接口
+^https:\/\/booking\.bestwehotel\.com\/proxy\/trip-hotel-banner\/activity\/getActivityInfo(\?.*)?$ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_16_16.js, tag=锦江荟去广告-锦江荟净化-列表横幅
+^https:\/\/sensors-ma\.bestwehotel\.com\/api\/v2\/sfo\/user_popup_configs(\?.*)?$ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_16_16.js, tag=锦江荟去广告-锦江荟净化-营销弹窗
+^https:\/\/agents\.bestwehotel\.com\/booking-agent\/booking\/question\/list(\?.*)?$ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_16_16.js, tag=锦江荟去广告-锦江荟净化-AI推荐问题
+^https:\/\/booking\.bestwehotel\.com\/proxy\/trip-search\/search\/findHotel(\?.*)?$ url script-request-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_16_16.js, tag=锦江荟去广告-锦江荟净化-附近酒店
+
+
+# --- 希尔顿荣誉客会去广告 | 杏九 ---
+^https:\/\/digital\.hilton\.com\.cn\/app-middleware\/graphql\?.*type=(splashAd|promotionSlots|homeLayoutConfig|queryNewHotels|MemberZone|getPopularCities|hotel)(&|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_17_17.js, tag=希尔顿荣誉客会去广告-希尔顿净化-主接口
+^https:\/\/sdk\.iad-05\.braze\.com\/api\/v3\/(data|template|content_cards\/sync)(\?.*)?$ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_17_17.js, tag=希尔顿荣誉客会去广告-希尔顿净化-弹窗广告
+
+
+# --- 知乎去广告 | 杏九 ---
+^https:\/\/www\.zhihu\.com\/zhihu-clean-settings url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_18_18.js, tag=知乎去广告-知乎-开关面板
+^https:\/\/api\.zhihu\.com\/people\/sidebar_card(\?|$) url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_18_18.js, tag=知乎去广告-知乎-侧边栏响应
+^https:\/\/(api|page-info|www|billboard-er)\.zhihu\.com\/(content-distribution-core\/bubble\/common\/show|commercial_api\/(launch_v2|real_time_launch_v2|real_time_second_floor_v2|real_time_pull_refresh_v2|app_float_layer|search_eggs|reward_video|sdk\/prefetch|banners_v3\/[^\/\?]+|(answer|article|question|pin)\/\d+\/[^\/\?]+)|ad-style-service\/request|me\/guides|guide_center\/strategy|slytherin\/(plus_panel_v2|scene\/coupon_countdown|scenes\/material)|event-center\/recommend\/window|content-promotion\/super-coupon\/remind|members\/[^\/]+\/medal_windows|unlimited\/go\/my_card\/all|related_recommend\/feed\/waterfall|(v\d+\/)?topstory\/hot-lists?\/everyone-seeing|rhea\/qa_ad_card\/.+|(?:api\/v\d+\/)?brand\/questions?\/\d+\/(?:activity\/.+|card|brand_info)|brand\/question\/lottery\/answer\/\d+\/info|api\/v1\/(?:blue_page\/(?:superquestion\/\d+\/answer\/\d+\/coupon|blue_box(?:\/.+)?)|coin_center\/client\/content_config)|api\/v4\/(answers|articles|pins)\/\d+\/recommendations|api\/v4\/(answers|articles)\/\d+\/included-column|api\/v4\/search\/related_queries\/(answer|article|pin)\/\d+|api\/v4\/crm\/(answer|article|question|pin)\/\d+\/advisor_cards|api\/v4\/creator\/people\/[^\/]+\/promotion|search\/(preset_words|recommend_query\/v2(\/tabs)?|hot_search))(\?|$) url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_18_18.js, tag=知乎去广告-知乎-去广告与搜索
+^https:\/\/api\.zhihu\.com\/unify-consumption\/convenient_entrance_panel(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_18_18.js, tag=知乎去广告-知乎-首页侧边栏
+^https:\/\/api\.zhihu\.com\/lab\/api\/config(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_18_18.js, tag=知乎去广告-知乎-实验配置
+^https:\/\/m-cloud\.zhihu\.com\/api\/cloud\/zhihu\/config\/all(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_18_18.js, tag=知乎去广告-知乎-云端配置
+^https:\/\/api\.zhihu\.com\/(unlimited\/go\/my_card\/all|people\/[^\/]+\/profile(\/tab)?)(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_18_18.js, tag=知乎去广告-知乎-我的页面
+^https:\/\/(api|page-info|www|billboard-er)\.zhihu\.com\/((v\d+\/)?topstory\/(recommend|hot-lists?\/[^\/\?]+)|root\/tab\/v2|search\/tabs|api\/v4\/search\/clicked_recommendation|search_v3|moments\/contacts|moments_v3|(v4\/)?questions\/\d+\/(feeds|answers)|v5\.1\/topics\/\d+\/feeds\/[^\/\?]+|rings\/v1\/\d+\/feeds\/[^\/\?]+|(answers|articles|pins)\/v2\/\d+|appview\/v2\/(answer|article)\/\d+|(simple-)?next-render|comment_v5\/[^\/]+\/\d+\/(list-headers|root_comment))(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_18_18.js, tag=知乎去广告-知乎-内容净化
+
+
+# --- 优酷去广告 | 杏九 ---
+^https:\/\/activity\.youku\.com\/youku-clean-settings url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_19_19.js, tag=优酷去广告-优酷-开关面板
+^https?:\/\/dorangesource\.alicdn\.com\/nsyk[a-z]+\.json(\?|$) url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_19_19.js, tag=优酷去广告-优酷-云控本地下发
+^https?:\/\/yk-ssp\.ad\.youku\.com\/(uts\/v1\/.+|unite|ui|rule|adcache|mhtmlv2|dot\/video|yk\/exp\.json)(\?|$) url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_19_19.js, tag=优酷去广告-优酷-去广告
+^https?:\/\/(un-acs\.youku\.com|youku-acs\.m\.taobao\.com|acs\.youkuplay\.com|acs\.youku\.com|acs\.m\.taobao\.com)\/gw\/mtop\.youku\.(xspace\.poplayer\.position\.query|xspace\.system\.layer\.query|xspace\.intelligence\.gettotalconfig\.withdebug|vip\.vserve\.dialog\.query|xmop\.strategyfacadeservice\.getcontent|vip\.onepay\.smart\.(event\.get|rule\.check))\/ url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_19_19.js, tag=优酷去广告-优酷-弹窗拦截
+^https?:\/\/dorangesource\.alicdn\.com\/im[a-z0-9]+\.json(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_19_19.js, tag=优酷去广告-优酷-云控索引接管
+^https?:\/\/ups\.youku\.com\/ups\/qget\.json(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_19_19.js, tag=优酷去广告-优酷-预览流去广告
+^https?:\/\/(un-acs\.youku\.com|youku-acs\.m\.taobao\.com|acs\.youkuplay\.com|acs\.youku\.com|acs\.m\.taobao\.com)\/gw\/(mtop\.youku\.play\.ups\.appinfo\.get|mtop\.youku\.pisp\.scripts\.get|mtop\.youku\.haidai\.lantern\.appconfig\.get|mtop\.youku\.columbus\.home\.(query|feed|module)|mtop\.youku\.columbus\.uc\.query|mtop\.youku\.soku\.yksearch|mtop\.youku\.soku\.common\.homeaientrance\.gethit|mtop\.youku\.xspace\.play\.position\.preload\.query|mtop\.youku\.columbus\.gateway\.new\.execute|mtop\.youku\.columbus\.ycp\.query|mtop\.relationrecommend\.wirelessrecommend\.recommend)\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_19_19.js, tag=优酷去广告-优酷-去广告与内容净化
+
+
+# --- 猫眼去广告 | 杏九 ---
+^https?:\/\/mapi\.dianping\.com\/mapi\/networktunnel\.bin url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_20_20.js, tag=猫眼去广告-猫眼Tunnel降级
+^https?:\/\/portal-portm\.meituan\.com\/horn_ios(\/mergeRequest)?(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_20_20.js, tag=猫眼去广告-猫眼Shark配置降级
+^https?:\/\/api\.maoyan\.com\/(intelligent\/opening-popup\/query|operation\/(v[23]\/queryAd|reservation\/list)|asset\/integration\/user\/coupon\/queryUserAsset|media\/activity\/ad\/.+|avitrade\/gateway\/(tag\/popus\/cinemapoint|attractions\/homes\/sights|resk\/project\/list)|goods\/queryItemForHomePage|market\/user\/coupon\/couponReceive|mmdb\/support\/entrance\/(notification|boardSights)|sns\/user\/mine\/tip|sns\/common\/feed\/(channel\/(type|v3\/type|v3\/list|list|recommend)|overseas\/list)|mmdb\/core\/(movie\/hotWords(V2)?|hot\/search\/ranking)|mmdb\/search\/integrated\/(tabs(V2)?|keyword\/(v1\/)?list))\.json url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_20_20.js, tag=猫眼去广告-猫眼核心净化
+^https?:\/\/api\.maoyan\.com\/(mmdb\/support\/hotTopic\/list|review\/topic\/hotList|review\/v2\/comments\/movie\/(commentsTopic|tagAndTopic)|sns\/news\/v3\/type\/\d+\/target\/\d+(\/top)?|mmdb\/movie\/(like\/list|v5\/\d+|\d+\/feature\/(v2\/list|related[^\/]*)))\.json url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_20_20.js, tag=猫眼去广告-猫眼电影详情页净化
+^https?:\/\/config\.maoyan\.com\/api\/(alert\/getUpdates|config\/getOperates)\.json url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_20_20.js, tag=猫眼去广告-猫眼广告配置净化
+^https?:\/\/yanchu\.maoyan\.com\/(myshow\/ajax\/(ad\/detail|position\/detail|recommend\/(performances|groupPurchase\/list|brand\/query|algoBillBoard\/list)|tx\/yellowStrip\/query)|my\/ianvs\/(categoryChannel\/giantFloor|movie\/mustSeeShows\/v2)) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_20_20.js, tag=猫眼去广告-猫眼演出页净化
+
+
+# --- 瑞幸咖啡去广告 | 杏九 ---
+^https?:\/\/capi\.lkcoffee\.com\/resource\/m\/(?:sys\/(?:(?:homePage|menu)\/contactor\/modules|(?:homePage\/)?common\/modules)|user\/alipay\/) url script-request-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_21_21.js, tag=瑞幸咖啡去广告-瑞幸咖啡登录态同步
+^https?:\/\/(?:e?capi|capisk)\.lkcoffee\.com\/resource\/(m\/(gatekeeper\/batchmodulecontrol|sys\/(config\/value|app\/(adposNew|carousel)|(homePage|menu)\/contactor\/modules|(homePage\/)?common\/modules|visual\/effect\/modules|base\/myLittleLuck)|aigc\/showAIButton|eorder\/product\/popHomepageFeedList|activity\/newDormantUser|promotion\/giftCard\/topPage|growUp\/calendarList)|core\/(v3\/product\/menuAdditional|v2\/menu\/recommenderScene)|user\/task\/taskMenuPushBar|seckill\/ar\/campaignBaseInfo)(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_21_21.js, tag=瑞幸咖啡去广告-瑞幸咖啡净化
+
+
+# --- 必胜客去广告 | 杏九 ---
+^https?:\/\/res\.pizzahut\.com\.cn\/CRM\/phad\/(?:media_pop|vipmine\/app|vipland\/vipCommon\/rn)\/ url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_22_22.js, tag=必胜客去广告-必胜客缓存去重
+^https?:\/\/(?:dynamicad\.pizzahut\.com\.cn\/api\/(?:app\/(?:newad(?:\/(?:bootStrap|newpop|promotionZone|feeds|multiBrand))?|nearbyStoreAds)|app6\/pop|homePage\/v3\/personalAd|ad\/primeThemePage|ordering\/ad)|appcommon\.(?:phdapp\.cn|pizzahut\.com\.cn)\/api\/(?:common\/multi\/send|popup\/v2\/needPopup)|mkt\.pizzahut\.com\.cn\/display_vip\/benefit\/v2\/vip\/query|appcoupon\.pizzahut\.com\.cn\/api\/vip\/queryBenefitForHomePage|res\.pizzahut\.com\.cn\/CRM\/phad\/(?:media_pop|vipmine\/app|vipland\/vipCommon\/rn)\/) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_22_22.js, tag=必胜客去广告-必胜客净化
+
+
+# --- 阿里巴巴去广告 | 杏九 ---
+^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.(?:taobao\.upp\.service\.gateway\/2\.0|alibaba\.cbu\.(?:rehoboam\.(?:getprotocol|taskinstance\.makedecision)|app\.(?:homepage\.(?:protocol|startup)|page\.protocol\.ssrgateway\/(?:1|2)\.0|workbench\.tpp))|alibaba\.(?:cybert\.getlayoutprotocols|wcs\.getpurecomponentdata)|1688\.(?:wirelesscenter\.recommend\.getpokerirecomcard|buyerservice\.promotion\.qomolangma\.card\.build|industry\.app\.homepage\.v5\.topcontrol)|relationrecommend\.wirelessrecommend\.recommend\/(?:1|2)\.0)\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_23_23.js, tag=阿里巴巴去广告-1688净化
+
+
+# --- 菜鸟去广告 | 杏九 ---
+^https?:\/\/dorangesource\.alicdn\.com\/nscn[a-z]+\.json(\?|$) url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_24_24.js, tag=菜鸟去广告-菜鸟-云控本地下发
+^https?:\/\/mobilegw(?:-sibling)?\.alipay\.com\/mgw\.htm(\?|$) url script-request-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_24_24.js, tag=菜鸟去广告-菜鸟-支付宝小程序开屏与数字推广净化
+^https?:\/\/dorangesource\.alicdn\.com\/im[a-z0-9]+\.json(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_24_24.js, tag=菜鸟去广告-菜鸟-云控索引接管
+^https?:\/\/(cn-acs\.m\.cainiao\.com|e2e-mtop\.cainiao\.com|netflow-mtop\.cainiao\.com|home-bff-mtop\.cainiao\.com|cn-lde-mtop\.cainiao\.com|acs-m\.conso\.cainiao\.com|guide-acs\.m\.taobao\.com)\/(gw|h5)\/(mtop\.cainiao\.guoguo\.nbnetflow\.ads\.(mshow|show(\.login)?|batch\.show(\.v2)?)(\.cn)?|mtop\.cainiao\.guoguo\.tdwxgateway\.ads\.show(\.cn)?|mtop\.cainiao\.global\.cngcf\.(nbnetflow\.(customer\.)?ads\.m?show|poplayer\.pull|ad\.render)(\.cn)?|mtop\.cainiao\.pickup\.alipay\.yz(\.tabthree)?\.resource\.home\.(header|footer)(\.cn)?|mtop\.cainiao\.app\.e2e\.engine\.page\.fetch(\.cn)?|mtop\.cainiao\.bff\.engine\.home\.main(\.cn)?|mtop\.cainiao\.tdbuyer\.cvr\.user\.strategy(\.cn)?|mtop\.cainiao\.tdservicedisplay\.service\.list\.discount(\.cn)?|mtop\.cainiao\.tdbuyer\.cusmer\.group\.international\.get\.global(\.cn)?|mtop\.cainiao\.lde\.detail\.ordercode\.mailno\.rescode\.get(\.cn)?)\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_24_24.js, tag=菜鸟去广告-菜鸟-全场景去广告与净化
+^https?:\/\/page\.cainiao\.com\/mcn\/union-post(\/index\.html)?(\?|#|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_24_24.js, tag=菜鸟去广告-菜鸟-寄件页AI与营销模块净化
+
+
+# --- 大润发优鲜去广告 | 杏九 ---
+^https?:\/\/(?:www|search|membase|cart)-yxapp\.feiniu\.com\/(?:home\/(?:homePage|memCardBindTip|newComeSelected)|category\/(?:childCategory|firstCategory|aggregateFirstCategory)|storehome\/new\/storeHomeIndex|feedsMouduleSearch\/feedsGoods|keySearch\/searchByKey|misc\/(?:memberIndex|asset|freshMoneyVoucher)|fresh\/monthlyPassCoupon|shopcart\/adminshopcart\/cartget)\/ url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_25_25.js, tag=大润发优鲜去广告-大润发优鲜-去广告与界面净化
+
+
+# --- 首旅如家去广告 | 杏九 ---
+^https?:\/\/app\.homeinns\.com\/api\/v5\/index_configs\?.*version= url script-request-header https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_26_26.js, tag=首旅如家去广告-首旅如家-清除配置304缓存
+^https?:\/\/app(?:-core)?\.homeinns\.com\/api\/(?:v5\/(?:index_configs|splashes)|v6\/indexs\/(?:new_index_v\d+|community)|v7\/club\/combine_tab(?:_v\d+)?|v8\/(?:recommend_hotels\/nearest|schedules)|v3\/(?:hotels|rooms)|v2\/hotels\/[^/?]+)(?:\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_26_26.js, tag=首旅如家去广告-首旅如家-去广告与界面净化
+
+
+# --- 百度地图去广告 | 杏九 ---
+^https?:\/\/newclient\.map\.baidu\.com\/client\/crossmarketing\/\?(?:oem|container.yuanfang|container.navi_tab|container.the_first|container.du_card_ugc_talos) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_27_27.js, tag=百度地图去广告-百度地图-云控配置净化
+^https?:\/\/newclient\.map\.baidu\.com\/client\/su\? url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_27_27.js, tag=百度地图去广告-百度地图-搜索联想净化
+^https?:\/\/newclient\.map\.baidu\.com\/client\/phpui2\/\?.*qt=(?:ads|hw|s)(?:&|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_27_27.js, tag=百度地图去广告-百度地图-搜索与详情二进制净化
+^https?:\/\/newclient\.map\.baidu\.com\/client\/phpui2\/\?.*qt=avocado(?:&|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_27_27.js, tag=百度地图去广告-百度地图-地点详情页净化
+^https?:\/\/newclient\.map\.baidu\.com\/(?:usercenter\/mine\/page|feed\/govui\/rich_content|client\/noticebar\/get|living\/growth\/resource\/distribute|contributor-bus\/bounty\/tips) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_27_27.js, tag=百度地图去广告-百度地图-首页与我的页净化
+^https?:\/\/(?:yongche\.baidu\.com\/(?:gomarketing\/api\/(?:activity\/pulldownnotice|popup\/getentrancecordovaurl)|goorder\/passenger\/(?:operationgirdle|cobuild\/pull|baseinfo)|marketing\/activity\/activitycard)|navimso\.map\.baidu\.com\/mso\/scene_engine\/navi_resource) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_27_27.js, tag=百度地图去广告-百度地图-打车与路线气泡净化
+
+
+# --- 汉堡王中国去广告 | 杏九 ---
+^https?:\/\/bdp-api\.bkchina\.cn\/miniprogram\/(?:homePagePopupAds|headBackgroundImages|benefitCards|popularActivityZones|activityEntrances|messageNotifications|promoPageDecorations|menuPageDecorations|voucherPackageBannerSettings|orderDetailPageBanners|orderDetailPopupAdvertisements|paymentPageBanners|hotWords)\/action\/queryList url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_28_28.js, tag=汉堡王中国去广告-汉堡王-去广告与页面净化
+^https?:\/\/bdp-api\.bkchina\.cn\/miniprogram\/(?:newVipExclusiveCoupons\/action\/queryCouponsList|menuPageSearchWords\/action\/queryOne) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_28_28.js, tag=汉堡王中国去广告-汉堡王-去新人券与搜索词
+^https?:\/\/bdp-cdn\.bkchina\.cn\/mpstatic\/homeStatic\/(?:homePagePopupAds|headBackgroundImages\d*|benefitCards|popularActivityZones\d*|activityEntrances\d*|messageNotifications|newVipExclusiveCoupons|couponcenterbanner\d*|orderDetailPopup)\.json url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_28_28.js, tag=汉堡王中国去广告-汉堡王-静态兜底广告净化
+^https?:\/\/saas\.e-pointchina\.com\.cn\/shop\/base\/serv\/banner\/list url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_28_28.js, tag=汉堡王中国去广告-汉堡王-商城横幅净化
+
+
+# --- 霸王茶姬去广告 | 杏九 ---
+^https?:\/\/gw\.chagee\.com\/(?:chagee-navigation-web\/api\/navigation\/decoration\/(?:adslot\/query|pageInfo)|chagee-airhub-config-server\/chagee-airhub-config-server\/config\/queryList)(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_29_29.js, tag=霸王茶姬去广告-霸王茶姬-去广告
+^https?:\/\/(?:miniapp|webapiga)\.qmai\.cn\/web\/(?:catering(?:2-apiserver)?\/(?:advertising\/(?:ad\/advertiseInfo(?:-bw)?|pop-coupon\/detail)|design\/(?:homePage-Config|config-profile))|account-center\/design\/config-profile|cmk-center\/marketing\/canvas\/advert-status)(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_29_29.js, tag=霸王茶姬去广告-霸王茶姬-HK去广告
+^https?:\/\/api-sea\.chagee\.com\/api\/(?:promotion-web\/(?:adv\/page-show|newcomer\/show-img)|navigation\/shoppingGuide\/homePage|marketing-activity-web\/collection-activity\/show-activity)(\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_29_29.js, tag=霸王茶姬去广告-霸王茶姬-国际版去广告
+
+
+# --- 美团外卖去广告 | 杏九 ---
+^https?:\/\/(?:portal-portm|h)\.meituan\.com\/horn_ios\/mergeRequest url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_30_30.js, tag=美团外卖去广告-美团外卖协议降级
+^https?:\/\/wmapi\.meituan\.com\/api\/(?:v7\/(?:openscreen|startpicture|loadInfo|poi\/search\/home\/hotlabelandhistory|poi\/order\/recommedproduct)|v6\/(?:home\/(?:bottom\/(?:tabs|resources)|topbuoy|sidebar|second\/floor|feeds\/(?:rcmdboard|tabs|mainlist)|pickup\/(?:header|list))|channel\/feeds\/(?:rcmd|tabs|list)|task\/mvpcoupon\/valid)|dsp\/getwindows|home\/message\/entrance|chat\/v1\/chatbot|search\/guide\/ranks|v13\/search\/promotionwords|v12\/order\/status|v1\/wmorder\/wmOrderDetailFeed|crossShopPurchase\/detailPage|v8\/(?:act\/getinfo|order\/getuserorders)|v10\/user\/functions\/list|shop\/common\/feed)(?:\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_30_30.js, tag=美团外卖去广告-美团外卖主接口净化
+^https?:\/\/scapi\.waimai\.meituan\.com\/api\/(?:v1\/(?:vision\/(?:page|modules)\/sc-native-home2|activity\/(?:banner|dialog))|v12\/poi\/supermarket\/channelpage)(?:\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_30_30.js, tag=美团外卖去广告-美团外卖闪购净化
+^https?:\/\/hcapi\.waimai\.meituan\.com\/storm\/bridge\/drug-home-page\/(?:vision-v2|feeds|poi-list-v2)(?:\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_30_30.js, tag=美团外卖去广告-美团外卖买药净化
+^https?:\/\/i\.waimai\.meituan\.com\/i\/must-try\/(?:poi_list|common_info)(?:\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_30_30.js, tag=美团外卖去广告-美团外卖必点榜净化
+^https?:\/\/sqt\.meituan\.com\/(?:s\/gateway\/mweb\/api\/(?:marketingPopup\/takeout|marketingResource\/show)|booking\/api\/marketing\/rewardBanner)(?:\?|$) url script-response-body https://raw.githubusercontent.com/jimmyfine/quantumultx-selected-app-adblock/main/Scripts/qx_app_30_30.js, tag=美团外卖去广告-美团外卖神抢手净化
