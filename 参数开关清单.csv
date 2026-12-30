@@ -1,0 +1,350 @@
+﻿App,Loon参数键,QX脚本参数键,Loon原默认值,QX默认值,开关标签,说明
+挖煤姬去广告,app2315_guides,guides,true,true,挖煤姬 - 隐藏首页「日淘攻略」,
+挖煤姬去广告,app2315_experiences,experiences,true,true,挖煤姬 - 隐藏首页「购物体验」,
+挖煤姬去广告,app2315_zones,zones,true,true,挖煤姬 - 隐藏相机专区 / 明星专区 / 分类专区,
+挖煤姬去广告,app2315_goods,goods,true,true,挖煤姬 - 隐藏首页商品瀑布流,
+挖煤姬去广告,app2315_coupon,coupon,true,true,挖煤姬 - 隐藏卡券中心与购物车优惠券,
+挖煤姬去广告,app2315_hotsearch,hotsearch,true,true,挖煤姬 - 隐藏搜索页热搜词,
+淘宝去广告,app2323_hide_home_icon_bar,hide_home_icon_bar,true,true,淘宝 - 首页-金刚区图标栏,隐藏首页「新人特惠 / 淘宝秒杀 / 领淘金币 / 阿里拍卖」图标栏
+淘宝去广告,app2323_tab_hide_shangou,tab_hide_shangou,false,true,淘宝 - 首页-顶栏-闪购,默认保留「闪购」频道 开启后隐藏
+淘宝去广告,app2323_tab_hide_guobu,tab_hide_guobu,true,true,淘宝 - 首页-顶栏-国补,隐藏顶栏「国补」频道
+淘宝去广告,app2323_tab_hide_double12,tab_hide_double12,true,true,淘宝 - 首页-顶栏-双12与大促,隐藏顶栏「双12 / 双11 / 大促」频道
+淘宝去广告,app2323_tab_hide_fliggy,tab_hide_fliggy,true,true,淘宝 - 首页-顶栏-飞猪,隐藏顶栏「飞猪」频道
+淘宝去广告,app2323_tab_hide_chuanda,tab_hide_chuanda,true,true,淘宝 - 首页-顶栏-穿搭,隐藏顶栏「穿搭」频道
+淘宝去广告,app2323_tab_hide_jujia,tab_hide_jujia,true,true,淘宝 - 首页-顶栏-居家,隐藏顶栏「居家」频道
+淘宝去广告,app2323_tab_hide_meishi,tab_hide_meishi,true,true,淘宝 - 首页-顶栏-美食,隐藏顶栏「美食」频道
+淘宝去广告,app2323_tab_hide_shuma,tab_hide_shuma,true,true,淘宝 - 首页-顶栏-数码,隐藏顶栏「数码」频道
+淘宝去广告,app2323_tab_hide_xinpin,tab_hide_xinpin,true,true,淘宝 - 首页-顶栏-新品,隐藏顶栏「新品」频道
+淘宝去广告,app2323_tab_hide_yundong,tab_hide_yundong,true,true,淘宝 - 首页-顶栏-运动,隐藏顶栏「运动」频道
+淘宝去广告,app2323_tab_hide_meizhuang,tab_hide_meizhuang,true,true,淘宝 - 首页-顶栏-美妆,隐藏顶栏「美妆」频道
+淘宝去广告,app2323_tab_hide_huwai,tab_hide_huwai,true,true,淘宝 - 首页-顶栏-户外,隐藏顶栏「户外」频道
+淘宝去广告,app2323_tab_hide_muying,tab_hide_muying,true,true,淘宝 - 首页-顶栏-母婴,隐藏顶栏「母婴」频道
+淘宝去广告,app2323_tab_hide_qiche,tab_hide_qiche,true,true,淘宝 - 首页-顶栏-汽车,隐藏顶栏「汽车」频道
+淘宝去广告,app2323_tab_hide_yuanchandi,tab_hide_yuanchandi,true,true,淘宝 - 首页-顶栏-原产地,隐藏顶栏「原产地」频道
+淘宝去广告,app2323_tab_hide_shepin,tab_hide_shepin,true,true,淘宝 - 首页-顶栏-奢品,隐藏顶栏「奢品」频道
+淘宝去广告,app2323_tab_hide_chaowan,tab_hide_chaowan,true,true,淘宝 - 首页-顶栏-潮玩,隐藏顶栏「潮玩」频道
+淘宝去广告,app2323_tab_hide_shuangdan,tab_hide_shuangdan,true,true,淘宝 - 首页-顶栏-双旦礼遇,隐藏顶栏「双旦礼遇」频道
+淘宝去广告,app2323_tab_hide_chongwu,tab_hide_chongwu,true,true,淘宝 - 首页-顶栏-宠物,隐藏顶栏「宠物」频道
+淘宝去广告,app2323_tab_hide_chaojilijian,tab_hide_chaojilijian,true,true,淘宝 - 首页-顶栏-超级立减,隐藏顶栏「超级立减」频道
+淘宝去广告,app2323_tab_hide_shengqianzhou,tab_hide_shengqianzhou,true,true,淘宝 - 首页-顶栏-省钱周,隐藏顶栏「省钱周」频道
+淘宝去广告,app2323_tab_hide_unknown,tab_hide_unknown,true,true,淘宝 - 首页-顶栏-未知新频道,白名单兜底：永久自动屏蔽未来新增的任意未知/大促频道
+淘宝去广告,app2323_mine_hide_coupon_card,mine_hide_coupon_card,true,true,淘宝 - 我的-领券中心,隐藏我的淘宝「领券中心」卡片
+盒马去广告,app2328_mine_hide_member_card,mine_hide_member_card,true,true,盒马 - 我的页隐藏「会员卡」,默认移除我的页会员相关卡片，关闭后恢复显示
+盒马去广告,app2328_mine_hide_toolbar,mine_hide_toolbar,true,true,盒马 - 我的页隐藏「工具栏」,默认移除客服小蜜/发票中心等，关闭后恢复显示
+大麦去广告,app2329_hide_home_hotitem,hide_home_hotitem,true,true,大麦 - 首页隐藏「必看演出」,关闭后恢复首页必看演出模块
+大麦去广告,app2329_hide_home_hotshow,hide_home_hotshow,true,true,大麦 - 首页隐藏「热映电影」,关闭后恢复首页热映电影模块
+大麦去广告,app2329_hide_home_movie_coming,hide_home_movie_coming,true,true,大麦 - 首页隐藏「待映电影」,关闭后恢复首页待映电影模块
+大众点评去广告,app2334_home_hide_feed,home_hide_feed,false,true,大众点评 - 首页-隐藏信息流瀑布,默认保留首页瀑布流（自动过滤广告卡）；开启后彻底隐藏整个首页瀑布流
+大众点评去广告,app2334_hide_tab_city,hide_tab_city,false,true,大众点评 - 首页-顶栏-城市频道,默认保留当前城市频道（全部隐藏时自动兜底保留城市频道）
+大众点评去广告,app2334_hide_tab_hottopic,hide_tab_hottopic,true,true,大众点评 - 首页-顶栏-热点,隐藏首页顶部「热点」频道
+大众点评去广告,app2334_hide_tab_nearby,hide_tab_nearby,true,true,大众点评 - 首页-顶栏-附近,隐藏首页顶部「附近」频道
+大众点评去广告,app2334_hide_tab_follow,hide_tab_follow,true,true,大众点评 - 首页-顶栏-关注,隐藏首页顶部「关注」频道
+大众点评去广告,app2334_hide_tab_pocket,hide_tab_pocket,true,true,大众点评 - 首页-顶栏-口袋专辑,隐藏首页顶部「口袋专辑」频道
+大众点评去广告,app2334_hide_tab_waimai,hide_tab_waimai,true,true,大众点评 - 首页-顶栏-品质外卖,隐藏首页顶部「品质外卖」频道
+大众点评去广告,app2334_hide_tab_weekend,hide_tab_weekend,true,true,大众点评 - 首页-顶栏-周末去哪,隐藏首页顶部「周末去哪」频道
+大众点评去广告,app2334_hide_tab_travel,hide_tab_travel,true,true,大众点评 - 首页-顶栏-旅行,隐藏首页顶部「旅行」频道
+大众点评去广告,app2334_hide_sidebar_float,hide_sidebar_float,true,true,大众点评 - 首页-侧边栏小浮窗,隐藏首页/详情页右下角小熊猫「免费领」与发布气泡浮窗
+大众点评去广告,app2334_my_hide_wallet_row,my_hide_wallet_row,true,true,大众点评 - 我的-卡券与钱包行,隐藏我的页「卡券 / 钱包 / 免费试 / 大众评审」行
+大众点评去广告,app2334_hide_note_center,hide_note_center,true,true,大众点评 - 我的-笔记达人中心,隐藏我的页「笔记达人中心」及发布第一篇笔记引导
+大众点评去广告,app2334_hide_checkin_review_cards,hide_checkin_review_cards,true,true,大众点评 - 我的-打卡足迹与评友中心,隐藏我的页「打卡足迹 / 评友中心」双卡
+大众点评去广告,app2334_hide_king_meishi,hide_king_meishi,false,true,大众点评 - 首页-金刚区-隐藏美食,开启后隐藏首页金刚区「美食」入口（默认保留）
+大众点评去广告,app2334_hide_king_xiuxian,hide_king_xiuxian,false,true,大众点评 - 首页-金刚区-隐藏休闲玩乐,开启后隐藏首页金刚区「休闲玩乐」入口（默认保留）
+大众点评去广告,app2334_hide_king_jiudian,hide_king_jiudian,true,true,大众点评 - 首页-金刚区-隐藏酒店民宿,开启后隐藏首页金刚区「酒店民宿」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_jingdian,hide_king_jingdian,true,true,大众点评 - 首页-金刚区-隐藏景点游玩,开启后隐藏首页金刚区「景点游玩」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_waimai,hide_king_waimai,true,true,大众点评 - 首页-金刚区-隐藏美团外卖,开启后隐藏首页金刚区「外卖 / 美团外卖」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_yiliao,hide_king_yiliao,true,true,大众点评 - 首页-金刚区-隐藏医疗口腔,开启后隐藏首页金刚区「医疗口腔」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_tejia,hide_king_tejia,true,true,大众点评 - 首页-金刚区-隐藏特价团,开启后隐藏首页金刚区「特价团」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_shangchang,hide_king_shangchang,true,true,大众点评 - 首页-金刚区-隐藏商场购物,开启后隐藏首页金刚区「商场购物」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_yangche,hide_king_yangche,true,true,大众点评 - 首页-金刚区-隐藏养车用车,开启后隐藏首页金刚区「养车用车」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_dianying,hide_king_dianying,false,true,大众点评 - 首页-金刚区-隐藏电影演出,开启后隐藏首页金刚区「电影演出」入口（默认保留）
+大众点评去广告,app2334_hide_king_shenghuo,hide_king_shenghuo,true,true,大众点评 - 首页-金刚区-隐藏生活服务,开启后隐藏首页金刚区「生活服务」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_shangou,hide_king_shangou,true,true,大众点评 - 首页-金刚区-隐藏闪购,开启后隐藏首页金刚区「闪购」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_xiaoxiang,hide_king_xiaoxiang,true,true,大众点评 - 首页-金刚区-隐藏小象超市,开启后隐藏首页金刚区「小象超市」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_kanbing,hide_king_kanbing,true,true,大众点评 - 首页-金刚区-隐藏看病买药,开启后隐藏首页金刚区「看病买药」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_lifa,hide_king_lifa,true,true,大众点评 - 首页-金刚区-隐藏男士理发,开启后隐藏首页金刚区「男士理发」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_anmo,hide_king_anmo,true,true,大众点评 - 首页-金刚区-隐藏按摩足疗,开启后隐藏首页金刚区「按摩足疗」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_xiyu,hide_king_xiyu,true,true,大众点评 - 首页-金刚区-隐藏洗浴汗蒸,开启后隐藏首页金刚区「洗浴汗蒸」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_ktv,hide_king_ktv,true,true,大众点评 - 首页-金刚区-隐藏KTV,开启后隐藏首页金刚区「KTV」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_yimei,hide_king_yimei,true,true,大众点评 - 首页-金刚区-隐藏医学美容,开启后隐藏首页金刚区「医学美容」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_jiuba,hide_king_jiuba,true,true,大众点评 - 首页-金刚区-隐藏酒吧,开启后隐藏首页金刚区「酒吧」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_jianshen,hide_king_jianshen,true,true,大众点评 - 首页-金刚区-隐藏游泳健身,开启后隐藏首页金刚区「游泳健身」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_qinzi,hide_king_qinzi,true,true,大众点评 - 首页-金刚区-隐藏亲子乐园,开启后隐藏首页金刚区「亲子乐园」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_spa,hide_king_spa,true,true,大众点评 - 首页-金刚区-隐藏美容SPA,开启后隐藏首页金刚区「美容SPA」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_zizhi,hide_king_zizhi,true,true,大众点评 - 首页-金刚区-隐藏资质规则,开启后隐藏首页金刚区「资质规则」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_all,hide_king_all,false,true,大众点评 - 首页-金刚区-隐藏全部服务,开启后隐藏首页金刚区「全部服务」入口（默认保留；全部隐藏时自动兜底保留）
+大众点评去广告,app2334_hide_king_yuangongcan,hide_king_yuangongcan,true,true,大众点评 - 首页-金刚区-隐藏员工餐,开启后隐藏首页金刚区「员工餐」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_yuangongchalv,hide_king_yuangongchalv,true,true,大众点评 - 首页-金刚区-隐藏员工差旅,开启后隐藏首页金刚区「员工差旅」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_chongwu,hide_king_chongwu,true,true,大众点评 - 首页-金刚区-隐藏宠物,开启后隐藏首页金刚区「宠物」入口（默认隐藏，关闭恢复）
+大众点评去广告,app2334_hide_king_liren,hide_king_liren,true,true,大众点评 - 首页-金刚区-隐藏丽人美发,开启后隐藏首页金刚区「丽人美发」入口（默认隐藏，关闭恢复）
+天猫去广告,app2337_home_hide_cash_icon,home_hide_cash_icon,true,true,天猫 - 首页隐藏「领现金」,开启后移除首页右上角「领现金」图标
+天猫去广告,app2337_home_hide_hot_words,home_hide_hot_words,true,true,天猫 - 首页隐藏搜索框下方热词,开启后移除首页搜索框下方热门搜索词条
+天猫去广告,app2337_home_hide_icon_bar,home_hide_icon_bar,true,true,天猫 - 首页隐藏金刚区图标栏,开启后移除首页「免单 / 淘宝秒杀 / 天猫超市 / 猫猫币 / 福气红包」图标栏
+天猫去广告,app2337_home_hide_promo_cards,home_hide_promo_cards,true,true,天猫 - 首页隐藏促销/直播红包卡片,开启后移除首页信息流中的消费券宫格、直播抢红包、活动 Banner 与推广广告卡
+天猫去广告,app2337_tab_hide_alihealth,tab_hide_alihealth,true,true,天猫 - 隐藏顶栏「阿里健康」,开启后移除首页顶栏「阿里健康」频道
+天猫去广告,app2337_tab_hide_guobu,tab_hide_guobu,true,true,天猫 - 隐藏顶栏「国补」,开启后移除首页顶栏「国补」频道
+天猫去广告,app2337_tab_hide_baibu,tab_hide_baibu,true,true,天猫 - 隐藏顶栏「百补」,开启后移除首页顶栏「百补」频道
+天猫去广告,app2337_mine_hide_coupon_card,mine_hide_coupon_card,true,true,天猫 - 我的天猫隐藏领券与资产卡,开启后移除我的天猫「双12领券中心 / 红包优惠券借钱 / 无门槛金刚券」卡片
+天猫去广告,app2337_mine_hide_icon_bar,mine_hide_icon_bar,true,true,天猫 - 我的天猫隐藏功能图标栏,开启后移除我的天猫「猫猫币 / 免单 / 免费兑鸡蛋 / 多买多返」图标栏
+沃尔玛去广告,app2341_walmart_hide_newcomer,walmart_hide_newcomer,true,true,沃尔玛 - 首页隐藏「新人三单」,开启后移除首页新人3单活动模块，关闭即可恢复
+沃尔玛去广告,app2341_walmart_hide_card_row,walmart_hide_card_row,true,true,沃尔玛 - 我的页隐藏「领购物卡」营销行,开启后移除我的页领购物卡/简单报/免费领卡等营销图标行，关闭即可恢复
+华住会去广告,app2348_removeTabMall,removeTabMall,true,true,华住会 - 去除底栏商城,隐藏底部导航栏「商城」标签
+华住会去广告,app2348_removeTabService,removeTabService,true,true,华住会 - 去除底栏服务,隐藏底部导航栏「服务」标签
+华住会去广告,app2348_removeTabMember,removeTabMember,true,true,华住会 - 去除底栏会员,隐藏底部导航栏「会员」标签
+华住会去广告,app2348_removeSearchWord,removeSearchWord,true,true,华住会 - 去除搜索框推荐词,去除首页搜索框默认推荐词
+华住会去广告,app2348_removeHomeNewGuest,removeHomeNewGuest,true,true,华住会 - 去除首页新客专享,去除首页「新客专享 超值惊喜好礼」卡片
+华住会去广告,app2348_removeHomeQuickEntry,removeHomeQuickEntry,true,true,华住会 - 去除首页快捷入口,去除首页「礼遇卡/企业预订/华住商城/逛逛」入口行
+华住会去广告,app2348_removeHomeMember,removeHomeMember,true,true,华住会 - 去除首页星会员特权,去除首页「星会员」月月领券/积分乐园/新年卡模块
+华住会去广告,app2348_removeHomeActivity,removeHomeActivity,true,true,华住会 - 去除首页活动优惠,去除首页「活动优惠」模块
+华住会去广告,app2348_removeHomeBrand,removeHomeBrand,true,true,华住会 - 去除首页华住品牌,去除首页「华住品牌」模块
+华住会去广告,app2348_removeHomeAbout,removeHomeAbout,true,true,华住会 - 去除首页了解华住会,去除首页底部「了解华住会」模块
+华住会去广告,app2348_removeMeTools,removeMeTools,true,true,华住会 - 去除我的常用工具,去除「我的」页面「常用工具」模块
+华住会去广告,app2348_removeDetailRecommend,removeDetailRecommend,true,true,华住会 - 去除附近推荐酒店,去除酒店详情页底部「附近推荐酒店」
+亚朵去广告,app2352_newUserGift,newUserGift,true,true,亚朵 - 首页-新人礼包,隐藏首页「新人礼包」模块
+亚朵去广告,app2352_homeQuickEntry,homeQuickEntry,true,true,亚朵 - 首页-快捷入口,隐藏首页「签到/任务中心/企业专享/亚朵锦囊」
+亚朵去广告,app2352_homeBrand,homeBrand,true,true,亚朵 - 首页-亚朵品牌,隐藏首页「亚朵品牌」模块
+亚朵去广告,app2352_homeRecommend,homeRecommend,true,true,亚朵 - 首页-推荐更多,隐藏首页「推荐更多」模块
+亚朵去广告,app2352_homeBottom,homeBottom,true,true,亚朵 - 首页-底部入口,隐藏首页底部「中国体验，亚朵见 / 企业服务」
+亚朵去广告,app2352_searchHotArea,searchHotArea,true,true,亚朵 - 搜索页-热门商圈,隐藏搜索页「热门商圈」模块
+亚朵去广告,app2352_memberTask,memberTask,true,true,亚朵 - 会员页-任务中心,隐藏会员页「任务中心」模块
+亚朵去广告,app2352_memberRights,memberRights,true,true,亚朵 - 会员页-权益精选,隐藏会员页「权益精选」模块
+亚朵去广告,app2352_memberPointHotel,memberPointHotel,true,true,亚朵 - 会员页-积分换房,隐藏会员页「积分换房」模块
+亚朵去广告,app2352_memberPointMall,memberPointMall,true,true,亚朵 - 会员页-积分商城,隐藏会员页「积分商城」模块
+锦江荟去广告,app2353_homeTopBanner,homeTopBanner,true,true,锦江荟 - 首页-顶部轮播图,隐藏首页顶部轮播焦点图
+锦江荟去广告,app2353_aiAssistant,aiAssistant,true,true,锦江荟 - 问AI或按住说话,隐藏底部悬浮的「问AI或按住说话」按钮
+锦江荟去广告,app2353_homeMemberDay,homeMemberDay,true,true,锦江荟 - 首页-疯狂星期五,隐藏首页「会员权益 / 疯狂星期五」倒计时模块
+锦江荟去广告,app2353_homeMemberCards,homeMemberCards,true,true,锦江荟 - 首页-会员四格卡片,隐藏首页「会员权益/积分攻略/疯狂星期五/积分商城」四格卡片
+锦江荟去广告,app2353_homeHighlights,homeHighlights,true,true,锦江荟 - 首页-精彩活动,隐藏首页「精彩活动」模块
+锦江荟去广告,app2353_listBanner,listBanner,true,true,锦江荟 - 列表页-活动横幅,隐藏酒店列表页顶部/腰部活动横幅
+锦江荟去广告,app2353_minePlusCard,minePlusCard,true,true,锦江荟 - 我的-Plus卡横幅,隐藏我的页面「Plus卡」推广横幅
+锦江荟去广告,app2353_detailNearby,detailNearby,true,true,锦江荟 - 详情页-附近酒店,隐藏酒店详情页底部「附近酒店」推荐
+希尔顿荣誉客会去广告,app2357_homeTopBanner,homeTopBanner,true,true,希尔顿荣誉客会 - 首页-顶部轮播图,隐藏首页顶部大轮播焦点图
+希尔顿荣誉客会去广告,app2357_homeSelected,homeSelected,true,true,希尔顿荣誉客会 - 首页-为您甄选,隐藏首页「为您甄选」模块
+希尔顿荣誉客会去广告,app2357_homePopularDest,homePopularDest,true,true,希尔顿荣誉客会 - 首页-热门目的地,隐藏首页「热门目的地」模块
+希尔顿荣誉客会去广告,app2357_homeNewHotels,homeNewHotels,true,true,希尔顿荣誉客会 - 首页-新店开幕,隐藏首页「新店开幕」模块
+希尔顿荣誉客会去广告,app2357_searchHotCities,searchHotCities,true,true,希尔顿荣誉客会 - 搜索页-热门城市,隐藏搜索页「热门城市」模块
+希尔顿荣誉客会去广告,app2357_accountBenefits,accountBenefits,true,true,希尔顿荣誉客会 - 账户页-会员专属入口,隐藏账户页「联名卡/当季活动/滴滴/积分竞拍」快捷入口
+希尔顿荣誉客会去广告,app2357_accountPoints,accountPoints,true,true,希尔顿荣誉客会 - 账户页-赚取与使用积分,隐藏账户页「赚取积分 / 使用积分」活动卡片
+知乎去广告,app2360_homeClub,homeClub,true,true,知乎 - 首页-活动Tab(CLUB),隐藏首页顶部 CLUB 等活动标签
+知乎去广告,app2360_homeFollow,homeFollow,false,true,知乎 - 首页-关注Tab,隐藏首页顶部关注标签（默认保留）
+知乎去广告,app2360_homeHot,homeHot,true,true,知乎 - 首页-热榜Tab,隐藏首页顶部热榜标签
+知乎去广告,app2360_hotWatching,hotWatching,true,true,知乎 - 热榜-底部大家都在看,隐藏热榜页底部的大家都在看推荐流
+知乎去广告,app2360_homeAudio,homeAudio,true,true,知乎 - 首页-右上角听,关闭顶栏右上角听书入口
+知乎去广告,app2360_homeBubble,homeBubble,true,true,知乎 - 首页-底部悬浮气泡,隐藏首页底部的活动与话题推广悬浮气泡
+知乎去广告,app2360_homeSbRing,homeSbRing,false,true,知乎 - 首页侧边栏-常逛圈子,隐藏首页左侧边栏中的常逛圈子（默认保留）
+知乎去广告,app2360_sPreset,sPreset,true,true,知乎 - 搜索-搜索框预设热词,隐藏首页与搜索框默认推荐热词
+知乎去广告,app2360_sGuess,sGuess,true,true,知乎 - 搜索-猜你想搜,隐藏搜索页猜你想搜并关闭缓存骨架屏
+知乎去广告,app2360_sHot,sHot,true,true,知乎 - 搜索-大家都在搜,隐藏搜索页热搜榜并关闭缓存骨架屏
+知乎去广告,app2360_sAI,sAI,true,true,知乎 - 搜索-AI搜索Tab与卡片,隐藏搜索结果页 AI 标签与 AI 卡片
+知乎去广告,app2360_sVoiceHold,sVoiceHold,true,true,知乎 - 搜索-按住提问,关闭搜索主页语音按住提问按钮
+知乎去广告,app2360_sVoiceBar,sVoiceBar,true,true,知乎 - 搜索-继续提问或按住说话,关闭搜索结果底部继续提问栏
+知乎去广告,app2360_sRelSearch,sRelSearch,true,true,知乎 - 搜索-搜索结果相关搜索,隐藏搜索结果页中的相关搜索模块
+知乎去广告,app2360_sAlsoSearch,sAlsoSearch,true,true,知乎 - 搜索-大家还搜了,隐藏搜索结果页点击返回后插入的大家还搜了
+知乎去广告,app2360_sRelAnswer,sRelAnswer,true,true,知乎 - 搜索-回答流相关搜索,隐藏回答流插页中的相关搜索模块
+知乎去广告,app2360_flContact,flContact,true,true,知乎 - 关注-通讯录朋友横幅,隐藏关注页通讯录朋友引导横幅
+知乎去广告,app2360_flRecFollow,flRecFollow,true,true,知乎 - 关注-推荐关注列表,隐藏关注页推荐关注答主列表
+知乎去广告,app2360_flRecFeed,flRecFeed,true,true,知乎 - 关注-为你推荐,隐藏关注页非关注答主推荐卡片
+知乎去广告,app2360_ansClub,ansClub,true,true,知乎 - 回答-相关圈子,隐藏回答底部相关圈子推荐
+知乎去广告,app2360_ansSearch,ansSearch,true,true,知乎 - 回答-底部搜索词,隐藏回答下方热门搜索词胶囊
+知乎去广告,app2360_ansFloatSearch,ansFloatSearch,true,true,知乎 - 回答-右下角悬浮搜索词,隐藏回答与文章右下角悬浮搜索胶囊
+知乎去广告,app2360_ansGift,ansGift,true,true,知乎 - 回答-送礼物,隐藏回答底部礼物打赏按钮
+知乎去广告,app2360_ansCol,ansCol,true,true,知乎 - 回答-内容所属专栏,隐藏回答底部所属专栏推荐卡片
+知乎去广告,app2360_ansHotCmt,ansHotCmt,true,true,知乎 - 回答-底部悬浮热评,隐藏回答底部悬浮热评条
+知乎去广告,app2360_ansAudio,ansAudio,true,true,知乎 - 回答-语音听过条,隐藏回答与文章内的播客听过朗读入口
+知乎去广告,app2360_ansAISummary,ansAISummary,true,true,知乎 - 回答-AI总结与划重点,关闭正文划词/段评/AI 助手总结提示
+知乎去广告,app2360_ansNext,ansNext,true,true,知乎 - 回答-其他问题与推荐文章,保留原问题全部回答，仅隐藏往下翻出现的其他问题与推荐文章
+知乎去广告,app2360_ansNextAll,ansNextAll,false,true,知乎 - 回答-隐藏下方全部回答与推荐,开启后只看当前回答或文章 隐藏下方所有其他回答与推荐（默认保留）
+知乎去广告,app2360_pinSearch,pinSearch,true,true,知乎 - 想法-底部搜索词,隐藏想法详情页底部的热门搜索词胶囊
+知乎去广告,app2360_pinRelRec,pinRelRec,true,true,知乎 - 内容-底部相关推荐,隐藏想法等内容底部的双列相关推荐瀑布流
+知乎去广告,app2360_cmtDiscuss,cmtDiscuss,true,true,知乎 - 评论-大家在讨论,隐藏评论区顶部大家在讨论引导条
+知乎去广告,app2360_cmtAuthor,cmtAuthor,true,true,知乎 - 评论-作者关注卡,隐藏评论区顶部作者信息卡片
+知乎去广告,app2360_cmtSurvey,cmtSurvey,true,true,知乎 - 评论-评论氛围调查,隐藏评论区底部满意度表情调查
+知乎去广告,app2360_mcSvip,mcSvip,true,true,知乎 - 我的-开通盐选会员卡,隐藏我的页横滑盐选会员卡片
+知乎去广告,app2360_mcKvip,mcKvip,true,true,知乎 - 我的-开通知识会员卡,隐藏我的页横滑知识会员卡片
+知乎去广告,app2360_mcRecent,mcRecent,true,true,知乎 - 我的-横滑卡最近浏览,隐藏我的页横滑区最近浏览
+知乎去广告,app2360_mcBookshelf,mcBookshelf,true,true,知乎 - 我的-横滑卡我的书架,隐藏我的页横滑区我的书架
+知乎去广告,app2360_mcGalaxy,mcGalaxy,true,true,知乎 - 我的-横滑卡社交星系,隐藏我的页横滑区知乎社交星系
+知乎去广告,app2360_mcRing,mcRing,true,true,知乎 - 我的-横滑卡圈子广场,隐藏我的页横滑区圈子广场
+知乎去广告,app2360_mineInsp,mineInsp,true,true,知乎 - 我的-灵感Tab,隐藏个人主页中的灵感标签
+知乎去广告,app2360_mineCreate,mineCreate,false,true,知乎 - 我的-创作Tab,隐藏创作标签（默认保留）
+知乎去广告,app2360_mineComment,mineComment,false,true,知乎 - 我的-评论Tab,隐藏评论标签（默认保留）
+知乎去广告,app2360_mineVote,mineVote,false,true,知乎 - 我的-赞同Tab,隐藏赞同标签（默认保留）
+知乎去广告,app2360_mineFav,mineFav,false,true,知乎 - 我的-收藏Tab,隐藏收藏标签（默认保留）
+知乎去广告,app2360_mineFollow,mineFollow,false,true,知乎 - 我的-关注Tab,隐藏关注标签（默认保留）
+知乎去广告,app2360_sbChallenge,sbChallenge,true,true,知乎 - 侧边栏-打卡挑战,隐藏我的侧边栏顶部「打卡挑战」
+知乎去广告,app2360_sbCreator,sbCreator,true,true,知乎 - 侧边栏-创作中心,隐藏我的侧边栏顶部「创作中心」
+知乎去广告,app2360_sbShelf,sbShelf,true,true,知乎 - 侧边栏-我的书架,隐藏我的侧边栏「我的书架」
+知乎去广告,app2360_sbWallet,sbWallet,true,true,知乎 - 侧边栏-我的钱包,隐藏我的侧边栏「我的钱包」
+知乎去广告,app2360_sbCourse,sbCourse,true,true,知乎 - 侧边栏-我的课程,隐藏我的侧边栏「我的课程」
+知乎去广告,app2360_sbYanxuan,sbYanxuan,true,true,知乎 - 侧边栏-盐言作者助手,隐藏我的侧边栏「盐言作者助手」
+知乎去广告,app2360_sbCoupon,sbCoupon,true,true,知乎 - 侧边栏-超赞包,隐藏我的侧边栏「超赞包」
+知乎去广告,app2360_sbMall,sbMall,true,true,知乎 - 侧边栏-商城,隐藏我的侧边栏「商城」
+知乎去广告,app2360_sbVipGift,sbVipGift,true,true,知乎 - 侧边栏-会员好礼,隐藏我的侧边栏「会员好礼」
+知乎去广告,app2360_sbConsult,sbConsult,true,true,知乎 - 侧边栏-付费咨询,隐藏我的侧边栏「付费咨询」
+知乎去广告,app2360_sbAIWorks,sbAIWorks,true,true,知乎 - 侧边栏-AI Works,隐藏我的侧边栏「AI Works」
+知乎去广告,app2360_sbYearly,sbYearly,true,true,知乎 - 侧边栏-年度盘点,隐藏我的侧边栏「年度盘点」
+知乎去广告,app2360_sbCoin,sbCoin,true,true,知乎 - 侧边栏-金币中心,隐藏我的侧边栏「金币中心」
+知乎去广告,app2360_sbCloud,sbCloud,true,true,知乎 - 侧边栏-云空间,隐藏我的侧边栏「云空间」
+优酷去广告,app2362_tabShortDrama,tabShortDrama,true,true,优酷 - 底栏-短剧Tab,隐藏底部导航栏中的短剧标签
+优酷去广告,app2362_tabVip,tabVip,true,true,优酷 - 底栏-会员Tab,隐藏底部导航栏中的会员标签
+优酷去广告,app2362_tabFindMovie,tabFindMovie,true,true,优酷 - 底栏-淘好片Tab,隐藏底部导航栏中的淘好片标签
+优酷去广告,app2362_homeDramaPromo,homeDramaPromo,true,true,优酷 - 首页-新剧开播推荐卡,隐藏轮播下方新剧开播推广模块
+优酷去广告,app2362_homeStudyIcon,homeStudyIcon,true,true,优酷 - 首页-学习时刻图标,隐藏首页搜索栏右侧学习时刻运营图标
+优酷去广告,app2362_homeFloatBall,homeFloatBall,true,true,优酷 - 首页-活动悬浮球,隐藏首页边缘浮动活动入口球
+优酷去广告,app2362_homePromo,homePromo,true,true,优酷 - 首页-老朋友限时特惠横幅,隐藏首页顶部会员特惠横幅卡片
+优酷去广告,app2362_chTv,chTv,true,true,优酷 - 顶栏频道-剧集,隐藏首页顶栏剧集频道
+优酷去广告,app2362_chMovie,chMovie,true,true,优酷 - 顶栏频道-电影,隐藏首页顶栏电影频道
+优酷去广告,app2362_chComic,chComic,true,true,优酷 - 顶栏频道-动漫,隐藏首页顶栏动漫频道
+优酷去广告,app2362_chVariety,chVariety,true,true,优酷 - 顶栏频道-综艺,隐藏首页顶栏综艺频道
+优酷去广告,app2362_chChild,chChild,true,true,优酷 - 顶栏频道-少儿,隐藏首页顶栏少儿频道
+优酷去广告,app2362_chDoc,chDoc,true,true,优酷 - 顶栏频道-纪录片,隐藏首页顶栏纪录片频道
+优酷去广告,app2362_chJuhaokan,chJuhaokan,true,true,优酷 - 顶栏频道-剧好看,隐藏首页顶栏剧好看频道
+优酷去广告,app2362_chSports,chSports,true,true,优酷 - 顶栏频道-体育,隐藏首页顶栏体育频道
+优酷去广告,app2362_chCulture,chCulture,true,true,优酷 - 顶栏频道-人文,隐藏首页顶栏人文频道
+优酷去广告,app2362_chAi,chAi,true,true,优酷 - 顶栏频道-AI专区,隐藏首页顶栏AI专区频道
+优酷去广告,app2362_chLive,chLive,true,true,优酷 - 顶栏频道-直播,隐藏首页顶栏直播频道
+优酷去广告,app2362_chEnt,chEnt,true,true,优酷 - 顶栏频道-娱乐,隐藏首页顶栏娱乐频道
+优酷去广告,app2362_chGame,chGame,true,true,优酷 - 顶栏频道-游戏,隐藏首页顶栏游戏频道
+优酷去广告,app2362_chNews,chNews,true,true,优酷 - 顶栏频道-资讯,隐藏首页顶栏资讯频道
+优酷去广告,app2362_chZhenxiang,chZhenxiang,true,true,优酷 - 顶栏频道-帧享,隐藏首页顶栏帧享频道
+优酷去广告,app2362_chKnowledge,chKnowledge,true,true,优酷 - 顶栏频道-新知,隐藏首页顶栏新知频道
+优酷去广告,app2362_chLexue,chLexue,true,true,优酷 - 顶栏频道-乐学,隐藏首页顶栏乐学频道
+优酷去广告,app2362_chHealth,chHealth,true,true,优酷 - 顶栏频道-健康,隐藏首页顶栏健康频道
+优酷去广告,app2362_chAuto,chAuto,true,true,优酷 - 顶栏频道-汽车,隐藏首页顶栏汽车频道
+优酷去广告,app2362_chOther,chOther,true,true,优酷 - 顶栏频道-其他与新增频道,拦截未来新增的未知频道
+优酷去广告,app2362_sbCoin,sbCoin,true,true,优酷 - 侧边栏-酷金币兑好礼,隐藏首页左侧边栏酷金币签到与任务模块
+优酷去广告,app2362_sbBuy,sbBuy,true,true,优酷 - 侧边栏-周边好物,隐藏首页左侧边栏优酷购/小卡/周边模块
+优酷去广告,app2362_sbGame,sbGame,true,true,优酷 - 侧边栏-即点即玩,隐藏首页左侧边栏小游戏与抽奖模块
+优酷去广告,app2362_sPreset,sPreset,true,true,优酷 - 搜索-搜索框预设热词,隐藏首页与搜索框默认填充推荐词
+优酷去广告,app2362_sHomeAIIcon,sHomeAIIcon,true,true,优酷 - 搜索-主页左上角AI图标,隐藏搜索主页顶部左侧AI入口图标
+优酷去广告,app2362_sHomeAIBubble,sHomeAIBubble,true,true,优酷 - 搜索-欢迎使用AI搜索气泡,隐藏搜索主页AI提示气泡与提问推荐词
+优酷去广告,app2362_sResultAI,sResultAI,true,true,优酷 - 搜索-结果页问AI入口,隐藏搜索结果页右上角问AI按钮
+优酷去广告,app2362_sDiscover,sDiscover,true,true,优酷 - 搜索-搜索发现,隐藏搜索主页搜索发现热词区
+优酷去广告,app2362_sRankList,sRankList,true,true,优酷 - 搜索-榜单,隐藏搜索主页热搜/电视剧/动漫等榜单区
+优酷去广告,app2362_sFilterMovie,sFilterMovie,true,true,优酷 - 搜索-筛选找片,隐藏搜索主页筛选找片入口块
+优酷去广告,app2362_sShortVideoTab,sShortVideoTab,true,true,优酷 - 搜索-短视频Tab,隐藏搜索结果顶部短视频分类标签
+优酷去广告,app2362_sRelSearch,sRelSearch,true,true,优酷 - 搜索-相关搜索,隐藏搜索结果信息流中的相关搜索词卡
+优酷去广告,app2362_sRelWorks,sRelWorks,false,true,优酷 - 搜索-相关作品,隐藏搜索结果中的相关作品推荐块（默认保留）
+优酷去广告,app2362_sRelShortVideo,sRelShortVideo,true,true,优酷 - 搜索-短视频,隐藏搜索结果中的相关短视频与底部短视频块
+优酷去广告,app2362_sMoreWorks,sMoreWorks,true,true,优酷 - 搜索-更多影视作品,隐藏搜索结果底部更多影视作品推荐流
+优酷去广告,app2362_mineHot,mineHot,true,true,优酷 - 我的-畅享热播好内容,隐藏我的页热播剧集横滑卡片
+优酷去广告,app2362_minePromo,minePromo,true,true,优酷 - 我的-会员特惠横条,隐藏我的页会员特惠与现金红包引导条
+优酷去广告,app2362_mineVipBenefit,mineVipBenefit,true,true,优酷 - 我的-会员权益,隐藏我的页九宫格中的会员权益列
+优酷去广告,app2362_mineActivity,mineActivity,true,true,优酷 - 我的-兴趣活动,隐藏我的页九宫格中的兴趣活动列
+优酷去广告,app2362_mineWelfare,mineWelfare,true,true,优酷 - 我的-福利中心,隐藏我的页九宫格中的福利中心列
+优酷去广告,app2362_mineExclusiveRec,mineExclusiveRec,true,true,优酷 - 我的-今日给您的专属推荐,隐藏我的页今日专属推荐剧集区
+优酷去广告,app2362_mineGuessLike,mineGuessLike,true,true,优酷 - 我的-猜你喜欢,隐藏我的页底部猜你喜欢分页信息流
+优酷去广告,app2362_vipCoin,vipCoin,true,true,优酷 - 会员-酷金币兑好物,隐藏会员页中的酷金币兑好物与任务模块
+优酷去广告,app2362_playFreeFlow,playFreeFlow,true,true,优酷 - 播放页-我要免流量提示,隐藏移动网络播放时的免流量推广条
+优酷去广告,app2362_playVipBanner,playVipBanner,true,true,优酷 - 播放页-88VIP开通横幅与按钮,隐藏播放器下方88VIP大黑卡及折叠开通按钮
+优酷去广告,app2362_playHighlightsTab,playHighlightsTab,true,true,优酷 - 播放页-看点Tab,隐藏播放页顶部看点标签
+优酷去广告,app2362_playDirectCard,playDirectCard,true,true,优酷 - 播放页-直通卡Tab,隐藏播放页顶部直通卡标签
+优酷去广告,app2362_playBookmark,playBookmark,true,true,优酷 - 播放页-抽书签Tab,隐藏播放页顶部抽书签标签
+优酷去广告,app2362_playRoleWall,playRoleWall,true,true,优酷 - 播放页-角色墙Tab,隐藏播放页顶部角色墙标签
+优酷去广告,app2362_playCloudMerch,playCloudMerch,true,true,优酷 - 播放页-云周边Tab,隐藏播放页顶部云周边标签
+优酷去广告,app2362_playMatchGame,playMatchGame,true,true,优酷 - 播放页-对对碰Tab,隐藏播放页顶部对对碰标签
+优酷去广告,app2362_playClub,playClub,true,true,优酷 - 播放页-剧乐部Tab,隐藏播放页顶部剧乐部标签
+优酷去广告,app2362_playStarCard,playStarCard,true,true,优酷 - 播放页-星星卡Tab,隐藏播放页顶部星星卡标签
+优酷去广告,app2362_playOtherTabs,playOtherTabs,true,true,优酷 - 播放页-其他运营活动Tab,隐藏其余非核心跳转类运营活动标签
+优酷去广告,app2362_playBehindScenes,playBehindScenes,true,true,优酷 - 播放页-花絮与精彩片段,隐藏选集下方花絮、专访与精彩片段卡
+优酷去广告,app2362_playExtraClips,playExtraClips,true,true,优酷 - 播放页-周边与专题视频,隐藏选集下方衍生周边与专题视频卡
+优酷去广告,app2362_playRank,playRank,true,true,优酷 - 播放页-播放页榜单,隐藏播放页下方热度与分类排行榜单
+优酷去广告,app2362_playRec,playRec,true,true,优酷 - 播放页-为你推荐,隐藏播放页底部为你推荐剧集流
+优酷去广告,app2362_cmtNotice,cmtNotice,true,true,优酷 - 讨论区-顶部滚动公告,隐藏讨论区顶部新剧与活动横幅公告
+优酷去广告,app2362_cmtTopic,cmtTopic,true,true,优酷 - 讨论区-主创团建与热聊,隐藏讨论区主创团建及话题互动横卡
+猫眼去广告,app2363_homeBroadcast,homeBroadcast,true,true,猫眼 - 隐藏首页抢票播报站,隐藏首页顶部金刚位下方的「抢票播报站」卡片
+猫眼去广告,app2363_homeDiscountCard,homeDiscountCard,true,true,猫眼 - 隐藏首页金刚位爆款周边,隐藏首页顶部金刚位下方的「爆款周边」卡片
+猫眼去广告,app2363_homeGoodsFloor,homeGoodsFloor,true,true,猫眼 - 隐藏首页中部爆款周边楼层,隐藏首页中部「爆款周边」横滑楼层
+猫眼去广告,app2363_homeSightsFloor,homeSightsFloor,false,true,猫眼 - 隐藏首页景点门票楼层,隐藏首页中部「景点门票」横滑楼层（默认保留）
+猫眼去广告,app2363_homeMustSeeFloor,homeMustSeeFloor,false,true,猫眼 - 隐藏首页必看演出楼层,隐藏首页中部「必看演出 / 密室玩乐」楼层（默认保留）
+猫眼去广告,app2363_homeWaterfall,homeWaterfall,true,true,猫眼 - 隐藏首页底部瀑布流,隐藏国内首页底部推荐瀑布流与分类栏（保留香港瀑布流 信息流广告仍屏蔽）
+猫眼去广告,app2363_showFeatured,showFeatured,true,true,猫眼 - 隐藏演出页精选专区,隐藏演出页底部的「精选专区」双列瀑布流、品牌卡、榜单卡与限时团购卡
+猫眼去广告,app2363_mineWaterfall,mineWaterfall,true,true,猫眼 - 隐藏我的页底部瀑布流,隐藏我的页底部的推荐瀑布流（关闭恢复 广告卡仍屏蔽）
+猫眼去广告,app2363_searchHotWords,searchHotWords,true,true,猫眼 - 隐藏搜索框热词,隐藏搜索框预设热词与大家都在搜
+猫眼去广告,app2363_searchRanking,searchRanking,true,true,猫眼 - 隐藏搜索页热搜榜单,隐藏搜索页同城/全国猫眼热搜榜
+猫眼去广告,app2363_searchBoardSights,searchBoardSights,true,true,猫眼 - 隐藏搜索页景点玩乐榜,隐藏搜索页热门景点与休闲玩乐推荐榜
+猫眼去广告,app2363_searchResultVideo,searchResultVideo,true,true,猫眼 - 隐藏搜索结果视频区块,隐藏搜索结果「全部」中的视频列表及「视频」分类标签
+猫眼去广告,app2363_searchResultNews,searchResultNews,true,true,猫眼 - 隐藏搜索结果资讯区块,隐藏搜索结果「全部」中的资讯列表及「资讯」分类标签
+猫眼去广告,app2363_searchExtraTabs,searchExtraTabs,true,true,猫眼 - 精简搜索页非核心标签,隐藏搜索页「景点门票」「休闲玩乐」标签及对应综合结果
+猫眼去广告,app2363_movieHotTopic,movieHotTopic,true,true,猫眼 - 隐藏电影详情页热议话题,隐藏电影详情页中的「热议话题」模块
+猫眼去广告,app2363_movieRelatedNews,movieRelatedNews,true,true,猫眼 - 隐藏电影详情页相关快讯,隐藏电影详情页底部的「相关快讯」模块
+猫眼去广告,app2363_movieRelatedMovies,movieRelatedMovies,true,true,猫眼 - 隐藏喜欢这部电影的人也喜欢,隐藏电影详情页底部的「喜欢这部电影的人也喜欢 / 相关影片」模块
+瑞幸咖啡去广告,app2365_homePromoCards,homePromoCards,true,true,瑞幸咖啡 - 首页-中部促销三卡片,隐藏首页中部领券、联名抽奖与周边促销卡片组
+瑞幸咖啡去广告,app2365_homeRecommend,homeRecommend,true,true,瑞幸咖啡 - 首页-人气推荐,隐藏首页「人气推荐」饮品推荐模块
+瑞幸咖啡去广告,app2365_homeMallFeed,homeMallFeed,true,true,瑞幸咖啡 - 首页-底部商品瀑布流,隐藏首页底部的年终大促/热销联名/秒杀即享商品瀑布流
+瑞幸咖啡去广告,app2365_aiLuckyFloat,aiLuckyFloat,true,true,瑞幸咖啡 - 全局-AI Lucky 悬浮球,隐藏首页与菜单页右下角的 AI Lucky 悬浮图标与气泡
+瑞幸咖啡去广告,app2365_mineLittleLuck,mineLittleLuck,true,true,瑞幸咖啡 - 我的-我的小幸运,隐藏我的页「我的小幸运」模块
+瑞幸咖啡去广告,app2365_mineGiftCard,mineGiftCard,true,true,瑞幸咖啡 - 我的-礼品卡,隐藏我的页「礼品卡」推荐模块
+瑞幸咖啡去广告,app2365_mineCalendar,mineCalendar,true,true,瑞幸咖啡 - 我的-咖啡日历,隐藏我的页「咖啡日历」打卡模块
+必胜客去广告,app2368_homeAssetsGuide,homeAssetsGuide,true,true,必胜客 - 首页-资产卡优惠条,隐藏首页会员资产卡下方的优惠滚动条
+必胜客去广告,app2368_homeMarketingBanner,homeMarketingBanner,true,true,必胜客 - 首页-活动横幅,隐藏首页金刚位下方的促销横幅
+必胜客去广告,app2368_homePromoZone,homePromoZone,true,true,必胜客 - 首页-今日热卖与领券区,隐藏首页「今日热卖 / 尊享卡专享 / 免费领券」三栏推荐卡片
+必胜客去广告,app2368_homeFeeds,homeFeeds,true,true,必胜客 - 首页-底部活动与商品瀑布流,隐藏首页下方全部双列活动海报与商品瀑布流
+必胜客去广告,app2368_mineBenefits,mineBenefits,true,true,必胜客 - 我的-套餐立即领取与权益卡,隐藏「我的」页下方的各种套餐立即领取与会员权益横滑卡片
+必胜客去广告,app2368_mineFeeds,mineFeeds,true,true,必胜客 - 我的-底部推荐活动,隐藏「我的」页底部的活动推荐卡片
+阿里巴巴去广告,app2371_home_hide_zgc,home_hide_zgc,true,true,阿里巴巴 - 首页-隐藏顶栏「找工厂」,开启后移除首页顶栏「找工厂」标签
+阿里巴巴去广告,app2371_home_hide_gyp,home_hide_gyp,true,true,阿里巴巴 - 首页-隐藏顶栏「工业品」,开启后移除首页顶栏「工业品」标签
+阿里巴巴去广告,app2371_tab_hide_maozi,tab_hide_maozi,true,true,阿里巴巴 - 首页-隐藏频道「帽子/头巾」,开启后移除首页频道栏「帽子/头巾」
+阿里巴巴去广告,app2371_tab_hide_shoushi,tab_hide_shoushi,true,true,阿里巴巴 - 首页-隐藏频道「手饰」,开启后移除首页频道栏「手饰」
+阿里巴巴去广告,app2371_tab_hide_gongzai,tab_hide_gongzai,true,true,阿里巴巴 - 首页-隐藏频道「公仔玩偶」,开启后移除首页频道栏「公仔玩偶」
+阿里巴巴去广告,app2371_tab_hide_chufang,tab_hide_chufang,true,true,阿里巴巴 - 首页-隐藏频道「厨房工具」,开启后移除首页频道栏「厨房工具」
+阿里巴巴去广告,app2371_tab_hide_jujia,tab_hide_jujia,true,true,阿里巴巴 - 首页-隐藏频道「居家日用」,开启后移除首页频道栏「居家日用」
+阿里巴巴去广告,app2371_tab_hide_jiajufu,tab_hide_jiajufu,true,true,阿里巴巴 - 首页-隐藏频道「家居服」,开启后移除首页频道栏「家居服」
+阿里巴巴去广告,app2371_tab_hide_gaodian,tab_hide_gaodian,true,true,阿里巴巴 - 首页-隐藏频道「糕点点心」,开启后移除首页频道栏「糕点点心」
+阿里巴巴去广告,app2371_tab_hide_shipin,tab_hide_shipin,true,true,阿里巴巴 - 首页-隐藏频道「饰品配件」,开启后移除首页频道栏「饰品配件」
+阿里巴巴去广告,app2371_tab_hide_zhuomian,tab_hide_zhuomian,true,true,阿里巴巴 - 首页-隐藏频道「桌面用品」,开启后移除首页频道栏「桌面用品」
+阿里巴巴去广告,app2371_tab_hide_qingjie,tab_hide_qingjie,true,true,阿里巴巴 - 首页-隐藏频道「身体清洁」,开启后移除首页频道栏「身体清洁」
+阿里巴巴去广告,app2371_tab_hide_zhipin,tab_hide_zhipin,true,true,阿里巴巴 - 首页-隐藏频道「纸品湿巾」,开启后移除首页频道栏「纸品湿巾」
+阿里巴巴去广告,app2371_tab_hide_nvxie,tab_hide_nvxie,true,true,阿里巴巴 - 首页-隐藏频道「女鞋」,开启后移除首页频道栏「女鞋」
+阿里巴巴去广告,app2371_tab_hide_fashi,tab_hide_fashi,true,true,阿里巴巴 - 首页-隐藏频道「发饰/头饰」,开启后移除首页频道栏「发饰/头饰」
+阿里巴巴去广告,app2371_tab_hide_shouna,tab_hide_shouna,true,true,阿里巴巴 - 首页-隐藏频道「收纳防尘」,开启后移除首页频道栏「收纳防尘」
+阿里巴巴去广告,app2371_tab_hide_baodai,tab_hide_baodai,true,true,阿里巴巴 - 首页-隐藏频道「女士包袋」,开启后移除首页频道栏「女士包袋」
+阿里巴巴去广告,app2371_tab_hide_other,tab_hide_other,true,true,阿里巴巴 - 首页-隐藏其余动态频道,开启后移除上述未列出的其他个性化推荐分类频道
+阿里巴巴去广告,app2371_home_hide_newuser_card,home_hide_newuser_card,true,true,阿里巴巴 - 首页-隐藏新人专享与0元拿样,开启后移除首页「新人专享 / 0元拿样」卡片
+阿里巴巴去广告,app2371_home_hide_doorway,home_hide_doorway,true,true,阿里巴巴 - 首页-隐藏常逛频道,开启后移除首页「常逛频道」（珠峰榜 / 哇噢定制 / 会员店）卡片
+阿里巴巴去广告,app2371_home_hide_maybe_like,home_hide_maybe_like,true,true,阿里巴巴 - 首页-隐藏信息流「你可能喜欢的」,开启后移除首页商品流中穿插的「你可能喜欢的」四宫格卡片
+阿里巴巴去广告,app2371_search_hide_hotword,search_hide_hotword,true,true,阿里巴巴 - 搜索-隐藏搜索框滚动热词,开启后移除首页、搜索页、找工厂与工业品搜索框内的默认滚动热词
+阿里巴巴去广告,app2371_search_hide_discovery,search_hide_discovery,true,true,阿里巴巴 - 搜索-隐藏搜索发现,开启后移除搜索页「搜索发现」词条
+阿里巴巴去广告,app2371_search_hide_hotrank,search_hide_hotrank,true,true,阿里巴巴 - 搜索-隐藏热搜榜单,开启后移除搜索页底部「热搜榜单」及商机榜单卡片
+阿里巴巴去广告,app2371_mine_hide_newuser_card,mine_hide_newuser_card,true,true,阿里巴巴 - 我的-隐藏新人专享限时福利,开启后移除「我的」页中间的「新人专享 限时福利」横条
+阿里巴巴去广告,app2371_zgc_hide_modules,zgc_hide_modules,true,true,阿里巴巴 - 找工厂-隐藏顶部金刚位与榜单,开启后移除「找工厂」页顶部金刚位、哇噢定制/闪电拿样及金牌制造榜等卡片
+阿里巴巴去广告,app2371_gyp_hide_modules,gyp_hide_modules,true,true,阿里巴巴 - 工业品-隐藏顶部商家与采购卡片,开启后移除「工业品」页珠峰头部商家、行家AI采/超工制造/企业采购卡片
+大润发优鲜去广告,app2376_homeNewUser,homeNewUser,true,true,大润发优鲜 - 首页-新人专享,隐藏首页顶部「福利1 新人N选一 / 新人专享价 / 新人大礼包」区域
+大润发优鲜去广告,app2376_mineSavingCard,mineSavingCard,true,true,大润发优鲜 - 我的-省钱卡,隐藏我的页顶部「省钱卡 / 超值优惠券包 / 天天0元领」卡片
+大润发优鲜去广告,app2376_mineGiftCard,mineGiftCard,true,true,大润发优鲜 - 我的-大润发电子购物卡,隐藏我的页「大润发电子购物卡」购卡推荐卡片
+首旅如家去广告,app2377_homeServices,homeServices,true,true,首旅如家 - 首页-金刚位,隐藏首页「任务中心 / 会员商城 / 电竞酒店 / 商旅客户 / 高星酒店 / 更多」金刚位
+首旅如家去广告,app2377_homeMemberRights,homeMemberRights,true,true,首旅如家 - 首页-如会员权益,隐藏首页「如LIFE俱乐部·如会员（会员月月领 / 商城兑好礼 / 邀请特权）」板块
+首旅如家去广告,app2377_homeNewUserGift,homeNewUserGift,true,true,首旅如家 - 首页-新人礼包,隐藏首页腰部「新人礼包」横幅（同接口其他跨界推广始终拦截）
+首旅如家去广告,app2377_homeSaleRecommend,homeSaleRecommend,true,true,首旅如家 - 首页-优惠推荐,隐藏首页「优惠推荐 / 团购套餐」板块
+首旅如家去广告,app2377_homeCommunity,homeCommunity,true,true,首旅如家 - 首页-旅行研究所,隐藏首页「旅行研究所（出行攻略/焕新好店/会员体验）」瀑布流
+首旅如家去广告,app2377_homeFranchise,homeFranchise,true,true,首旅如家 - 首页-加盟合作,隐藏首页「加盟合作（投资测算/我要加盟/预约参观）」板块
+首旅如家去广告,app2377_homeBrandHall,homeBrandHall,true,true,首旅如家 - 首页-品牌馆,隐藏首页「品牌馆（璞隐/如家精选/和颐至尚）」板块
+首旅如家去广告,app2377_homeBrandEndorsement,homeBrandEndorsement,true,true,首旅如家 - 首页-低价保证与反馈,隐藏首页底部「低价保证 / 意见反馈」卡片
+首旅如家去广告,app2377_minePrivilege,minePrivilege,true,true,首旅如家 - 我的-专属特权,隐藏我的页「专属特权（每日签到/月月领券/邀请特权等）」卡片
+首旅如家去广告,app2377_mineRainbowBean,mineRainbowBean,true,true,首旅如家 - 我的-彩虹如愿豆,隐藏我的页「我的彩虹如愿豆（去花豆/去赚豆/会员商城兑好物）」板块
+首旅如家去广告,app2377_mineRuheShop,mineRuheShop,true,true,首旅如家 - 我的-如盒商城,隐藏我的页「如盒商城」换购推荐板块
+首旅如家去广告,app2377_mineMemberActivity,mineMemberActivity,true,true,首旅如家 - 我的-会员活动,隐藏我的页及酒店详情页「免费会员活动」板块
+首旅如家去广告,app2377_detailMoreHotels,detailMoreHotels,true,true,首旅如家 - 酒店详情-更多酒店,隐藏酒店详情页底部「更多酒店」周边推荐列表
+百度地图去广告,app2378_tab_hide_ai,tab_hide_ai,true,true,百度地图 - 底栏-隐藏出行问想想,隐藏底栏中间「出行问想想 / 长按说话」AI 按钮
+百度地图去广告,app2378_tab_hide_taxi,tab_hide_taxi,true,true,百度地图 - 底栏-隐藏打车,隐藏底栏「打车」标签，配合隐藏出行问想想可精简为 首页/周边/我的 三栏
+百度地图去广告,app2378_home_hide_feed,home_hide_feed,true,true,百度地图 - 首页-隐藏推荐与内容精选,隐藏首页上拉抽屉「精选功能推荐」与「优质内容精选」瀑布流
+百度地图去广告,app2378_home_hide_ai_trip,home_hide_ai_trip,true,true,百度地图 - 首页-隐藏AI此刻出行卡,隐藏首页底部「AI此刻·最优路线」智能出行卡片
+百度地图去广告,app2378_search_hide_hotword,search_hide_hotword,true,true,百度地图 - 搜索-隐藏搜索框热词,隐藏首页及搜索页搜索框滚动热词
+百度地图去广告,app2378_search_hide_hotrank,search_hide_hotrank,true,true,百度地图 - 搜索-隐藏热度飙升榜,隐藏搜索页「热度飙升榜」与「吃喝玩乐」榜
+百度地图去广告,app2378_search_hide_ai,search_hide_ai,true,true,百度地图 - 搜索-隐藏AI模式与问一问,隐藏搜索页左上角「AI模式」按钮、「AI搜索 一问即答」入口与联想词「问一问AI」条目
+百度地图去广告,app2378_search_hide_xiaodu,search_hide_xiaodu,true,true,百度地图 - 搜索-隐藏小度想想浮标,隐藏搜索页键盘上方「小度想想」语音浮标与页面引导浮条
+百度地图去广告,app2378_poi_hide_ask_ai,poi_hide_ask_ai,true,true,百度地图 - 详情页-隐藏问一问AI,隐藏地点详情页顶部「问一问 AI」标签
+百度地图去广告,app2378_poi_hide_ai_search,poi_hide_ai_search,true,true,百度地图 - 详情页-隐藏AI你可能想搜,隐藏地点详情页「AI推荐·你可能想搜/可能想问」卡片
+百度地图去广告,app2378_poi_hide_notes,poi_hide_notes,true,true,百度地图 - 详情页-隐藏相关笔记,隐藏地点详情页横向「相关笔记」图文滑动卡片
+百度地图去广告,app2378_poi_hide_ai_review,poi_hide_ai_review,true,true,百度地图 - 详情页-隐藏AI评价,隐藏地点详情页评论区「AI评价」卡片
+百度地图去广告,app2378_poi_hide_hotel,poi_hide_hotel,true,true,百度地图 - 详情页-隐藏附近酒店推荐,隐藏地点详情页「附近酒店推荐」卡片
+百度地图去广告,app2378_poi_hide_surrounding,poi_hide_surrounding,true,true,百度地图 - 详情页-隐藏周边推荐,隐藏地点详情页「周边推荐」卡片
+百度地图去广告,app2378_poi_hide_discover,poi_hide_discover,true,true,百度地图 - 详情页-隐藏发现瀑布流,隐藏地点详情页「发现」图文攻略瀑布流
+百度地图去广告,app2378_route_hide_scenic,route_hide_scenic,true,true,百度地图 - 路线-隐藏沿途热门景区,隐藏驾车路线规划页「查看沿途热门景区」推荐卡片
+百度地图去广告,app2378_mine_hide_ugc,mine_hide_ugc,true,true,百度地图 - 我的-隐藏全民共建,隐藏我的页「全民共建 / 反馈中心」赏金任务卡
+美团外卖去广告,app2390_hide_tab_shenquan,hide_tab_shenquan,true,true,美团外卖 - 隐藏底栏神券,隐藏首页底部导航栏神券标签
+美团外卖去广告,app2390_hide_mine_assets,hide_mine_assets,true,true,美团外卖 - 隐藏我的资产,隐藏我的页我的资产模块
+美团外卖去广告,app2390_hide_mine_wallet,hide_mine_wallet,true,true,美团外卖 - 隐藏我的钱包,隐藏我的页我的钱包模块
+美团外卖去广告,app2390_hide_mine_recommend,hide_mine_recommend,true,true,美团外卖 - 隐藏我的更多推荐,隐藏我的页更多推荐模块
+美团外卖去广告,app2390_hide_mine_favorite,hide_mine_favorite,false,true,美团外卖 - 隐藏我的收藏,隐藏我的页我的收藏模块
+美团外卖去广告,app2390_hide_mine_functions,hide_mine_functions,false,true,美团外卖 - 隐藏我的功能,隐藏我的页我的功能模块
+美团外卖去广告,app2390_hide_mine_services,hide_mine_services,false,true,美团外卖 - 隐藏我的服务,隐藏我的页我的服务模块
