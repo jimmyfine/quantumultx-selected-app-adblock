@@ -32,3 +32,5 @@
 - `qx_app_28_28.js` — **汉堡王中国去广告** — <https://raw.githubusercontent.com/xingjiu29/BurgerKing/refs/heads/main/BurgerKing.js>
 - `qx_app_29_29.js` — **霸王茶姬去广告** — <https://raw.githubusercontent.com/xingjiu29/CHAGEE/refs/heads/main/CHAGEE.js>
 - `qx_app_30_30.js` — **美团外卖去广告** — <https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/refs/heads/main/Meituan%20Waimai.js>
+- `qx_app_31_31.js` — **小象超市去广告（App 版本 7.42.0）** — <https://raw.githubusercontent.com/xingjiu29/Xiaoxiang-Supermarket/refs/heads/main/Xiaoxiang%20Supermarket.js>
+- `qx_app_32_32.js` — **神州租车去广告（App 版本 9.6.6）** — <https://raw.githubusercontent.com/xingjiu29/CAR-Inc./refs/heads/main/CAR%20Inc.js>

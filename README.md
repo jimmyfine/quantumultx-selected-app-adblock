@@ -1,6 +1,6 @@
 # 精选 App 去广告合集（Quantumult X 独立版）
 
-这是与 Loon 版分开的 QX 配置片段和脚本包。本次只读取 Loon 源文件生成新文件，没有改写或发布 Loon 版。
+这是与 Loon 版分开的 QX 配置片段和脚本包。本次同步新增小象超市（App 7.42.0）与神州租车（App 9.6.6），没有改写或发布 Loon 版。
 
 ## 一键导入
 
@@ -12,8 +12,8 @@
 
 - `filter.snippet`、`rewrite.snippet`：供一键导入使用的 QX 远程过滤与重写资源。
 - `mitm-hostname.txt`：需要加入 MITM 的主机名列表。
-- `精选App去广告合集-QuantumultX.conf`：手动合并用的 QX 配置片段，含 `32` 个 App 分组、`[filter_local]`、`[rewrite_local]`、`[mitm]`。
-- `Scripts/`：QX 本地脚本副本及 mock JSON 响应脚本；共 76 个 JS 文件。
+- `精选App去广告合集-QuantumultX.conf`：手动合并用的 QX 配置片段，含 `34` 个 App 分组、`[filter_local]`、`[rewrite_local]`、`[mitm]`。
+- `Scripts/`：QX 本地脚本副本及 mock JSON 响应脚本；共 78 个 JS 文件。
 - `参数开关清单.csv`：逐项列出 349 个 Loon switch 及 QX 全开值。
 - `SOURCES.md`：上游 JS 文件与来源 URL 对照。
 - `IMPORT.md`、`quantumult-x-import.json`：导入链接与对应的 QX 资源 JSON。
@@ -37,7 +37,7 @@
 - 原配置的 46 个 JSON mock 响应已用 QX `script-echo-response` 脚本生成，保留原 JSON、HTTP 状态码和 `Content-Type`。
 - Loon 的 `binary-body-mode=true` 在 QX 没有直接对应选项；相关脚本请求已转换为 QX body 脚本入口，需要设备上重点验证。源配置共有 8 条此类标注。
 - 88 条复合 `AND` 过滤规则保留原条件表达式并转换最终拦截策略；官方样例未列出这类复合条件，建议在 QX 中检查解析结果。
-- JS 是本次转换时的快照，不会随上游自动更新；QX 远程资源可从本仓库刷新。没有在设备上逐个启动 32 个 App 做运行时效果测试。
+- JS 是本次转换时的快照，不会随上游自动更新；QX 远程资源可从本仓库刷新。没有在设备上逐个启动 34 个 App 做运行时效果测试。
 
 ## 来源与语法依据
 

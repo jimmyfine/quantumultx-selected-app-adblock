@@ -403,3 +403,11 @@ ip6-cidr, 2405:1480:3000:303f::303f/128, reject, no-resolve
 ip6-cidr, 2405:1480:3000:400b::400b/128, reject, no-resolve
 ip6-cidr, 2405:1480:1000:3::1e/128, reject, no-resolve
 ip6-cidr, 2405:1480:2000:3::5/128, reject, no-resolve
+
+# --- 小象超市去广告 | 杏九 ---
+AND,((DOMAIN,mall.meituan.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),reject
+AND,((DOMAIN,maicai.meituan.com),(DEST-PORT,443),(NOT,((PROTOCOL,HTTPS)))),reject
+
+# --- 神州租车去广告 | 杏九 ---
+host,lcweb.zuche.com,reject
+host,dualstack-logs.amap.com,reject
